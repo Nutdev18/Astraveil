@@ -1,0 +1,672 @@
+#land.reef,
+#land.clock,
+#land.dawn {
+  background-size: 100% 100%;
+}
+.targetPower {
+  display: block;
+  color: #ffe5a8;
+  font-size: 15rem;
+}
+.miniLoot {
+  width: 31rem;
+  height: 31rem;
+}
+.miniLoot .art {
+  width: 100%;
+  height: 100%;
+  filter: drop-shadow(0 0 4rem #ffe88252);
+}
+.loot:has(.miniLoot) {
+  gap: 10rem;
+}
+.gearDrop {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12rem;
+  background: linear-gradient(90deg, transparent, #e8c5801a, transparent);
+  padding: 6rem;
+  margin: 10rem 0;
+  font-size: 16rem;
+}
+.gearDrop b {
+  color: var(--gold);
+}
+.gearDrop .art {
+  height: 42rem;
+  width: 44rem;
+}
+.panel.volumes {
+  width: 1120rem;
+}
+.chapGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  column-gap: 14rem;
+  margin-bottom: 11rem;
+}
+.chapGrid .chapterbtn {
+  gap: 9rem;
+  padding: 0 18rem;
+}
+.chapGrid .chapterbtn b {
+  font-size: 20rem;
+}
+.chapGrid .chapterbtn:before {
+  background: linear-gradient(90deg, #031225c7, #0c193654, #071834ad);
+}
+.chapGrid .chapterbtn {
+  text-shadow: 0 2rem 3rem #001630;
+}
+.bookmarks {
+  display: flex;
+  gap: 5rem;
+  background: #051226cd;
+  padding: 4rem;
+  border: 1rem solid #aecbf05c;
+  border-radius: 12rem;
+}
+.bookmarks button {
+  font-size: 18rem;
+  font-weight: 600;
+  color: #b9cfe8;
+  padding: 5rem 23rem;
+  border: 1rem solid transparent;
+  border-radius: 9rem;
+  min-width: 95rem;
+}
+.bookmarks .active {
+  background: linear-gradient(#385780, #233d60);
+  border-color: #ffd690b5;
+  color: #ffe7b5;
+  box-shadow: inset 0 0 12rem #ffe8bc17;
+}
+.bookmarks i,
+.canrank {
+  position: absolute;
+  top: 2rem;
+  right: 2rem;
+  background: #ff6a70;
+  border: 1rem solid #ffe7ad;
+  width: 9rem;
+  height: 9rem;
+  border-radius: 50%;
+  box-shadow: 0 0 7rem #ff8a44;
+}
+.bookmarks button:hover {
+  background-color: #304465;
+}
+.heroes .bookmarks,
+.quests .bookmarks {
+  margin-left: auto;
+}
+.tasks {
+  grid-template-rows: repeat(4, 1fr);
+}
+.canrank {
+  top: 37rem;
+  right: 7rem;
+  width: 21rem;
+  height: 21rem;
+  color: white;
+  display: grid;
+  place-items: center;
+  background: #13775d;
+  box-shadow: 0 0 9rem #5dffbd;
+  font: bold 17rem/1 Arial;
+}
+.rank6 {
+  --rim: #ff9575;
+  box-shadow: 0 0 8rem #ff8f6370;
+}
+.rank6 .lit {
+  color: #ffb074;
+}
+.rating {
+  position: absolute;
+  top: 13rem;
+  left: 12rem;
+  padding: 4rem 12rem 4rem 8rem;
+  font-weight: bold;
+  font-size: 15rem;
+  color: #ffe2a3;
+  border: 1rem solid #e5c0898c;
+  border-radius: 14rem;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  background: #081831dd;
+  box-shadow: 0 2rem 7rem #0004;
+}
+.profileart > div {
+  padding-inline: 16rem;
+}
+.rating svg {
+  color: var(--gold);
+}
+.wornList,
+.rankCenter,
+.emptySlot {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  gap: 8rem;
+}
+.emptySlot {
+  align-items: center;
+  justify-content: center;
+  margin: 25rem 0;
+  color: #ccdcf3;
+}
+.wearSlot,
+.storePiece {
+  display: flex;
+  background: linear-gradient(110deg, #2b4769a8, #12294991);
+  border: 1rem solid #98c7fd52;
+  border-radius: 10rem;
+  padding: 5rem 14rem;
+  gap: 14rem;
+}
+.wearSlot {
+  text-align: left;
+  justify-content: flex-start;
+  flex: 1;
+  max-height: 80rem;
+}
+.wearSlot > svg {
+  margin-left: auto;
+  color: #ffd699;
+}
+.wearSlot small,
+.storePiece small,
+.rankPath small {
+  display: block;
+  color: #c7dcf8;
+  font-size: 15rem;
+}
+.wearSlot b,
+.storePiece b {
+  color: #ffe3aa;
+}
+.itemArt,
+.emptyItem {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 57rem;
+  height: 57rem;
+  border-radius: 9rem;
+  position: relative;
+}
+.itemArt {
+  background: radial-gradient(ellipse at bottom, color-mix(in srgb, var(--hue) 40%, transparent), #09162e);
+  border: 1rem solid var(--hue);
+}
+.itemArt .art {
+  width: 96%;
+  height: 96%;
+}
+.itemArt > b {
+  position: absolute;
+  bottom: -2rem;
+  right: -4rem;
+  background: #051225e6;
+  padding: 1rem 4rem;
+  border-radius: 5rem;
+  color: #ffe9a3;
+  font: bold 15rem Georgia;
+}
+.emptyItem {
+  font: 30rem Georgia;
+  border: 1rem dashed #87abce8c;
+  background: #07162880;
+  color: #abbed6;
+}
+.setInfo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15rem;
+  color: #abbed6;
+  font-size: 15rem;
+  padding: 7rem 0;
+  background: #081a33c4;
+  border-radius: 8rem;
+}
+.setInfo .active,
+.mint {
+  color: #7ff3cc;
+}
+.storeGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 13rem;
+}
+.storePiece {
+  flex-direction: column;
+  gap: 2rem;
+  font-size: 18rem;
+  padding: 11rem;
+}
+.storePiece .itemArt {
+  width: 89rem;
+  height: 89rem;
+  margin-bottom: 5rem;
+}
+.storePiece.sealed .itemArt {
+  filter: grayscale(0.85) brightness(0.65);
+}
+.storePiece.chosen {
+  background: linear-gradient(#70583955, #385370);
+  box-shadow: 0 0 16rem #ffdf8b30;
+  border-color: var(--gold);
+}
+.gearBar,
+.ratingDiff,
+.copyLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.gearBar {
+  margin: 19rem 0 10rem;
+  color: #ffe0a1;
+  font-size: 19rem;
+}
+.gearBar span {
+  color: #d2e4ff;
+  font-size: 17rem;
+}
+.wardrobe .setInfo {
+  gap: 28rem;
+  font-size: 17rem;
+}
+.ratingDiff {
+  gap: 11rem;
+  justify-content: center;
+  font-size: 19rem;
+}
+.ratingDiff b,
+.copyLine b {
+  color: var(--gold);
+  font-size: 23rem;
+}
+.ratingDiff small {
+  font-weight: 700;
+  font-size: 18rem;
+}
+.wardrobe .ratingDiff {
+  margin: 16rem 0 6rem;
+}
+.rankCenter {
+  text-align: center;
+  gap: 3rem;
+}
+.rankPath {
+  display: flex;
+  gap: 8rem;
+}
+.rankPath > div {
+  flex: 1;
+  border: 1rem solid #98c7fd52;
+  border-radius: 9rem;
+  background: #081c37;
+  padding: 7rem 0;
+}
+.rankPath .nextRank {
+  background: linear-gradient(#64533a80, #262947);
+  border-color: #ffe28f;
+  color: var(--gold);
+}
+.rankCenter p {
+  color: #c1d2ec;
+  font-size: 16rem;
+}
+.copyBar {
+  border-radius: 6rem;
+  background: #07152c;
+  height: 8rem;
+  overflow: hidden;
+}
+.copyBar i {
+  height: 100%;
+  display: block;
+  background: linear-gradient(90deg, #de8b32, #ffdf80);
+}
+.sixStars {
+  filter: drop-shadow(0 0 11rem #ff964499);
+}
+.compact .wornList {
+  gap: 4rem;
+}
+.compact .itemArt,
+.compact .emptyItem {
+  width: 46rem;
+  height: 46rem;
+}
+.compact .storePiece .itemArt {
+  width: 80rem;
+  height: 80rem;
+}
+.compact .wearSlot {
+  padding: 3rem 11rem;
+}
+.compact .profileart > div {
+  padding-bottom: 13rem;
+}
+.compact .profileart p {
+  font-size: 15rem;
+  margin-top: 4rem;
+}
+.compact .rankPath > div {
+  padding: 4rem;
+}
+.compact .rankCenter p {
+  font-size: 15rem;
+}
+.compact .rankCenter {
+  gap: 1rem;
+}
+.compact .setInfo {
+  padding: 4rem 0;
+}
+.cinemenu .setting {
+  padding-block: 9rem;
+}
+.profileart .liveFace {
+  transform-origin: 50% 27%;
+  animation: portraitBreathe 5.8s ease-in-out infinite;
+}
+@keyframes portraitBreathe {
+  0%,
+  100% {
+    transform: scale(1.024) translate(-0.4%, 0.15%);
+  }
+  46% {
+    transform: scale(1.048) translate(0.55%, -0.72%) rotate(0.48deg);
+  }
+  73% {
+    transform: scale(1.035) translate(0.36%, 0.12%) rotate(0.12deg);
+  }
+}
+.eyelids {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  animation: blink 9s linear infinite;
+}
+@keyframes blink {
+  0%,
+  26%,
+  28.4%,
+  76%,
+  78.2%,
+  100% {
+    opacity: 0;
+  }
+  26.65%,
+  27.55%,
+  76.8%,
+  77.35% {
+    opacity: 1;
+  }
+}
+.starVapor,
+.arcLight {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.starVapor {
+  background: radial-gradient(
+    ellipse at 0 53%,
+    color-mix(in srgb, var(--aura) 27%, transparent),
+    transparent 43%
+  );
+  mix-blend-mode: screen;
+}
+.starVapor i,
+.idleDust i {
+  position: absolute;
+  bottom: 18%;
+  width: 4rem;
+  height: 4rem;
+  background: white;
+  border-radius: 50%;
+  box-shadow:
+    0 0 3rem 1rem var(--aura),
+    0 0 10rem 2rem var(--aura);
+  animation: starDust var(--life) var(--delay) ease-in infinite;
+  opacity: 0;
+}
+.starVapor i:nth-child(3n) {
+  width: 13rem;
+  height: 13rem;
+  clip-path: polygon(50% 0, 59% 40%, 100% 50%, 59% 60%, 50% 100%, 41% 60%, 0 50%, 41% 40%);
+}
+@keyframes starDust {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0);
+  }
+  38% {
+    opacity: 0.97;
+  }
+  65% {
+    opacity: 0.6;
+    transform: translate(var(--drift), -210rem) scale(0.8);
+  }
+  100% {
+    opacity: 0;
+    transform: translate(0, -366rem) scale(0.3);
+  }
+}
+.arcLight:after,
+.arcLight:before {
+  content: '';
+  position: absolute;
+  width: 165%;
+  height: 41%;
+  top: 10%;
+  left: -34%;
+  border-radius: 50%;
+  border-bottom: 2rem solid var(--aura);
+  box-shadow:
+    0 4rem 6rem -5rem white,
+    0 10rem 13rem -9rem var(--aura);
+  transform: rotate(-21deg);
+  animation: litArc 4.8s infinite ease-in-out;
+}
+.arcLight:after {
+  animation-delay: -2.7s;
+  rotate: 45deg;
+  border-width: 1rem;
+}
+@keyframes litArc {
+  0%,
+  100% {
+    translate: 0 23%;
+    opacity: 0;
+  }
+  50% {
+    opacity: 0.8;
+  }
+  85% {
+    translate: 0 -9%;
+    opacity: 0;
+  }
+}
+#board .stanceParts {
+  display: block;
+  position: relative;
+}
+#board .stanceParts .art {
+  position: absolute;
+  inset: 0;
+  background-position: center bottom;
+}
+#board .feet {
+  clip-path: inset(78% 0 0);
+}
+#board .smallEyes {
+  animation-delay: var(--phase);
+}
+#board .unit:not(.fallen) .sprite:not(.stanceParts),
+#board .unit:not(.fallen) .upper,
+.fighter .art {
+  transform-origin: 50% 97%;
+  animation: stance var(--tempo, 3.3s) ease-in-out var(--phase, -0.9s) infinite;
+}
+#board .unit.hovering:not(.fallen) .sprite {
+  animation-name: glide;
+}
+#board .unit:not(.fallen) .upper {
+  transform-origin: 50% 78%;
+  animation-name: readyPose;
+  clip-path: inset(0 0 20% 0);
+}
+#board .unit.casting:not(.fallen) .upper {
+  animation-name: castStance;
+}
+#board .unit.roaming:not(.fallen) .sprite {
+  animation-name: prowl;
+}
+#board .unit.heavy:not(.fallen) .sprite {
+  animation-name: weight;
+}
+.fighter .art {
+  transform-origin: 50% 100%;
+}
+.lineup > div:nth-child(2) {
+  --phase: -1.9s;
+  --tempo: 3.8s;
+}
+.lineup > div:nth-child(3) {
+  --phase: -0.4s;
+  --tempo: 3.1s;
+}
+@keyframes stance {
+  0%,
+  100% {
+    transform: rotate(-1.1deg);
+  }
+  42% {
+    transform: translateY(-3.3rem) rotate(1.55deg);
+  }
+  72% {
+    transform: translateY(-0.45rem) rotate(0.6deg);
+  }
+}
+@keyframes readyPose {
+  0%,
+  100% {
+    transform: rotate(-1.15deg);
+  }
+  40% {
+    transform: translateY(-1.1rem) rotate(1.9deg);
+  }
+  70% {
+    transform: rotate(0.65deg);
+  }
+}
+@keyframes castStance {
+  0%,
+  100% {
+    transform: rotate(1deg);
+  }
+  48% {
+    transform: translateY(-1.1rem) rotate(-1.95deg);
+  }
+  80% {
+    transform: rotate(-0.1deg);
+  }
+}
+@keyframes glide {
+  0%,
+  100% {
+    transform: translate(-1rem, -2rem) rotate(-2deg);
+  }
+  43% {
+    transform: translate(3rem, -15rem) rotate(1.7deg);
+  }
+  73% {
+    transform: translate(-1rem, -9rem) rotate(0.4deg);
+  }
+}
+@keyframes prowl {
+  0%,
+  100% {
+    transform: rotate(0.9deg);
+  }
+  36% {
+    transform: translate(-2rem, -3.5rem) rotate(-1.65deg);
+  }
+  75% {
+    transform: rotate(-0.5deg);
+  }
+}
+@keyframes weight {
+  0%,
+  100% {
+    transform: rotate(0.8deg);
+  }
+  56% {
+    transform: rotate(-1.1deg) translateY(-2.75rem);
+  }
+}
+.idleDust {
+  position: absolute;
+  bottom: 0;
+  left: 24%;
+  width: 52%;
+  height: 40%;
+  pointer-events: none;
+}
+.idleDust i {
+  --life: var(--tempo);
+  --delay: var(--phase);
+  left: 6%;
+  width: 3rem;
+  height: 3rem;
+  bottom: 0;
+  animation-name: emberRise;
+}
+.idleDust i:nth-child(2) {
+  left: 80%;
+  animation-delay: calc(var(--phase) - 0.9s);
+}
+.idleDust i:nth-child(3) {
+  left: 53%;
+  animation-delay: calc(var(--phase) - 1.7s);
+}
+@keyframes emberRise {
+  0% {
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.95;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(8rem, -44rem) scale(0.4);
+  }
+}
+.noIdle :is(.liveFace, .sprite, .upper, .fighter .art) {
+  animation: none !important;
+}
+.noIdle :is(.eyelids, .starVapor, .arcLight, .idleDust) {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  :is(.liveFace, .sprite, .upper, .fighter .art) {
+    animation: none !important;
+  }
+  :is(.eyelids, .starVapor, .arcLight, .idleDust) {
+    display: none;
+  }
+}

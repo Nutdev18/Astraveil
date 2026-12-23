@@ -1,0 +1,51 @@
+/* Keep the attributes of a unit and its formation rank together. */
+#board .unit:not(.monster) .nameplate {
+  width: 212rem;
+  left: -16rem;
+  padding-left: 59rem;
+}
+.fieldRank {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 54rem;
+  font-size: 12.5rem;
+  font-weight: 700;
+  line-height: 1.4;
+  border-radius: 6rem 0 0 6rem;
+  border-right: 1rem solid #ffffff29;
+  white-space: nowrap;
+}
+.fieldRank.vanguard {
+  background: linear-gradient(125deg, #70512494, #48342470);
+  color: #ffdc96;
+}
+.fieldRank.rearguard {
+  background: linear-gradient(125deg, #286f9794, #0b507c70);
+  color: #8be6ff;
+}
+.fieldResonance {
+  color: #9df4e3;
+  border-left: 1rem solid #afc7da6e;
+  margin-left: 12rem;
+  padding-left: 12rem;
+  white-space: nowrap;
+}
+.fieldResonance svg {
+  margin-right: 4rem;
+}
+#board .above {
+  pointer-events: none;
+}
+#board .statuses i,
+#board .warning {
+  white-space: nowrap;
+  line-height: 1.26;
+}
+#board .monster .targetBtn {
+  width: 202rem;
+  left: -9rem;
+}

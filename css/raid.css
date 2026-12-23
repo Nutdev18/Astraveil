@@ -1,0 +1,320 @@
+.raidShortcut,
+.raidPage .farmLinks .art {
+  color: #ffdeff;
+}
+.raidShortcut {
+  display: flex;
+  align-items: center;
+  gap: 8rem;
+  font-weight: bold;
+  padding: 5rem 14rem 5rem 7rem;
+  background: linear-gradient(100deg, #532567, #2b254b);
+  border: 1rem solid #dfabffab;
+  border-radius: 9rem;
+  box-shadow: inset 0 0 14rem #c975ff28;
+}
+.raidShortcut .art,
+.raidPage .farmLinks .art {
+  width: 32rem;
+  height: 32rem;
+  filter: drop-shadow(0 0 6rem #cb6dff);
+}
+.raidStage {
+  height: min(566rem, calc(var(--gh) - 270rem));
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  margin-bottom: 11rem;
+  background: #150e25;
+}
+.raidStage .sunArena {
+  position: absolute;
+  inset: 0;
+  z-index: -3;
+  background-size: cover;
+  background-position: center 43%;
+}
+.raidStage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background:
+    linear-gradient(90deg, #040c21fa, #0f122dee 24%, #0b1129bc 37%, transparent 59%),
+    linear-gradient(0deg, #060b21ee, transparent 32%, transparent 88%, #1809236e);
+}
+.raidInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: absolute;
+  left: 45rem;
+  top: 6%;
+  bottom: 6%;
+  width: 444rem;
+}
+.raidEyebrow {
+  color: #e0c1ff;
+  letter-spacing: 1rem;
+  font-size: 16rem;
+  font-weight: 700;
+  display: flex;
+  gap: 9rem;
+  align-items: center;
+}
+.raidInfo h1 {
+  font-size: 46rem;
+  color: #ffdf99;
+  line-height: 1.4;
+  text-shadow: 0 3rem 16rem #ff701447;
+}
+.raidInfo p {
+  color: #cfddf1;
+  font-size: 17rem;
+  line-height: 1.65;
+}
+.raidInfo p b {
+  color: #fff1c6;
+}
+.raidLoot,
+.raidTeamPower,
+.raidParty,
+.raidName h3 {
+  display: flex;
+  align-items: center;
+}
+.raidLoot {
+  border-block: 1rem solid #916bbb99;
+  background: linear-gradient(100deg, #49277888, #20174188);
+  gap: 14rem;
+  border-radius: 9rem;
+  padding: 10rem 16rem;
+}
+.raidLoot .art {
+  width: 60rem;
+  height: 64rem;
+  filter: drop-shadow(0 0 8rem #c97cff88);
+}
+.raidLoot div {
+  font-size: 20rem;
+  color: #efd3ff;
+  font-weight: bold;
+}
+.raidLoot b {
+  color: #ffe1a0;
+  font: 700 24rem Georgia;
+}
+.raidLoot small {
+  display: block;
+  font-weight: 400;
+}
+.raidLoot span {
+  margin-left: auto;
+  display: grid;
+  text-align: center;
+  min-width: 70rem;
+  border-left: 1rem solid #dfafff55;
+  padding-left: 16rem;
+  color: #dac7f4;
+  font-size: 15rem;
+}
+.raidTeamPower {
+  justify-content: space-between;
+  margin-bottom: 8rem;
+}
+.raidTeamPower span {
+  color: #ffe2a4;
+  font: bold 22rem Georgia;
+}
+.raidParty {
+  justify-content: space-between;
+}
+.raidParty div {
+  position: relative;
+}
+.raidParty div:nth-child(4) {
+  margin-left: 10rem;
+}
+.raidParty .face {
+  width: 78rem;
+  height: 80rem;
+  border: 1rem solid #83cdee;
+  border-radius: 8rem;
+  box-shadow: 0 2rem 9rem #0006;
+}
+.raidParty div:nth-child(n + 4) .face {
+  border-color: #eab867;
+}
+.raidParty small {
+  position: absolute;
+  bottom: 0;
+  inset-inline: 0;
+  text-align: center;
+  font-size: 14rem;
+  color: white;
+  font-weight: 700;
+  padding-top: 15rem;
+  background: linear-gradient(transparent, #020918ee);
+  border-radius: 8rem;
+}
+.raidName {
+  position: absolute;
+  bottom: 5%;
+  left: 71%;
+  transform: translateX(-50%);
+  background: linear-gradient(90deg, transparent, #080821ef 14% 86%, transparent);
+  padding: 7rem 80rem;
+  color: #d6bafa;
+  text-align: center;
+  white-space: nowrap;
+  border-block: 1rem solid;
+  border-image: linear-gradient(90deg, transparent, #e3b5f6, transparent) 1;
+  font-size: 16rem;
+}
+.raidName h3 {
+  font-size: 24rem;
+  color: #fff4db;
+  justify-content: center;
+  gap: 12rem;
+}
+.raidName b {
+  color: white;
+}
+.raidFloor {
+  position: absolute;
+  left: 49%;
+  width: 44%;
+  bottom: 19%;
+  height: 13%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, #140823da 30%, #ac39edab 62%, #ffceff99 66%, transparent 70%);
+  box-shadow: 0 0 24rem #e86cff;
+}
+.raidStage .eclipse {
+  position: absolute;
+  height: 74%;
+  width: 49%;
+  left: 46.5%;
+  bottom: 23%;
+  filter: drop-shadow(0 0 15rem #37105d) drop-shadow(0 6rem 8rem #19051c);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.noIdle) .raidStage .eclipse {
+    animation: raidFloat 3.4s ease-in-out infinite alternate;
+  }
+}
+@keyframes raidFloat {
+  to {
+    transform: translateY(-9rem) rotate(1.2deg);
+  }
+}
+.compact .raidInfo {
+  top: 4%;
+  bottom: 4%;
+}
+.compact .raidInfo h1 {
+  font-size: 36rem;
+}
+.compact .raidInfo p {
+  font-size: 16rem;
+  line-height: 1.5;
+}
+.compact .raidLoot {
+  padding-block: 5rem;
+}
+.compact .raidLoot .art {
+  height: 50rem;
+  width: 52rem;
+}
+.compact .raidParty .face {
+  height: 66rem;
+}
+.compact .raidName {
+  bottom: 3%;
+}
+
+.raidActions {
+  display: flex;
+  gap: 12rem;
+}
+.raidActions button {
+  flex: 1;
+  padding-inline: 8rem;
+  gap: 9rem;
+}
+.raidPage .farmLinks button {
+  padding-inline: 12rem;
+  gap: 6rem;
+}
+.raidRunBanner {
+  border-color: #bd89e9bd;
+  background-position: center 35%;
+}
+.raidRunBanner:before {
+  background: linear-gradient(90deg, #160b2cf5, #24173875 38%, #4129520d 53%, #0e1020c9);
+}
+.raidRunBanner > .eclipse {
+  position: absolute;
+  width: 195rem;
+  height: 100%;
+  left: 45%;
+  top: 0;
+  background-size: auto 157rem;
+  background-position: center -20rem;
+  transform: translateX(-50%);
+  z-index: -1;
+  filter: drop-shadow(0 1rem 10rem #170525);
+}
+.raidRunBanner > span {
+  color: #efd4ff;
+  border: 1rem solid #d595ff66;
+}
+.raidRunBanner .sunStone,
+.stoneSlots .charged {
+  filter: drop-shadow(0 0 6rem #c277ff);
+}
+.raidRunStatus {
+  display: flex;
+  align-items: center;
+  gap: 16rem;
+  padding: 13rem 24rem;
+  border-block: 1rem solid #bd91ff55;
+  border-radius: 12rem;
+  background: linear-gradient(110deg, #4b236177, #231d4899 67%, #653e8d44);
+  margin: 16rem 0 5rem;
+}
+.raidRunStatus .face {
+  width: 60rem;
+  height: 60rem;
+  border-radius: 50%;
+  border: 2rem solid #ffda89;
+}
+.raidRunStatus b {
+  display: block;
+  color: #ffe398;
+  font-size: 21rem;
+}
+.raidRunStatus small {
+  color: #d0ccf5;
+  font-size: 16rem;
+}
+.stoneSlots {
+  margin-left: auto;
+  display: flex;
+  gap: 5rem;
+}
+.stoneSlots .art {
+  height: 48rem;
+  width: 42rem;
+}
+.stoneSlots .empty {
+  filter: grayscale(1);
+  opacity: 0.25;
+}
+.raidRunBanner ~ .runCounts div:nth-child(3) b,
+.raidRunBanner + #runStats .runCounts div:nth-child(3) b {
+  color: #e8b8ff;
+}
+.raidRunBanner + #runStats .runTrack i {
+  background: linear-gradient(90deg, #813ddd, #d591ff 84%, #ffe6bb);
+}

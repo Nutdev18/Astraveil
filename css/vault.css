@@ -1,0 +1,985 @@
+nav .tab {
+  width: 193rem;
+  gap: 11rem;
+  font-size: 21rem;
+}
+nav .tab .ping {
+  right: 26rem;
+}
+.kitControls,
+.itemActions,
+.farmLinks,
+.listFoot,
+.pager,
+.tileFoot,
+.bagCounts,
+.gearTile,
+.relicHead,
+.baseStats,
+.receiver,
+.farmRow,
+.farmPower,
+.oddsTitle,
+.chooseSet,
+.payout,
+.dropHero,
+.teamPeople {
+  display: flex;
+  align-items: center;
+}
+.kitControls,
+.itemActions {
+  gap: 10rem;
+}
+.kitControls button,
+.itemActions button {
+  flex: 1;
+  padding-inline: 11rem;
+  font-size: 18rem;
+}
+.wearSlot em,
+.receiver em {
+  font-style: normal;
+}
+.bagCounts {
+  gap: 7rem;
+  margin-inline-start: 10rem;
+}
+.bagCounts > button {
+  color: #ccdef6;
+  font-size: 17rem;
+  gap: 3rem;
+  padding: 6rem 13rem;
+  border-radius: 9rem;
+  border: 1rem solid transparent;
+  background: #05152c4d;
+}
+.bagCounts > button:hover,
+.bagCounts > button.on {
+  background: #203956c9;
+  border-color: #ffc46b99;
+  color: #fff2d8;
+}
+.bagCounts b {
+  margin-left: 6rem;
+  color: #ffdf9d;
+  font: bold 24rem Georgia;
+  vertical-align: middle;
+}
+.farmLinks {
+  margin-left: auto;
+}
+.farmLayout,
+.vaultBody {
+  height: min(555rem, calc(var(--gh) - 267rem));
+  margin-bottom: 12rem;
+}
+.vaultBody,
+.bagList,
+.farmRoutes,
+.farmTarget,
+.farmScene,
+.itemDetail,
+.emptyBag {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.vaultBody {
+  gap: 15rem;
+}
+.filterRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr) 1.05fr 85rem;
+  gap: 12rem;
+}
+.filterRow select,
+.clearFilters {
+  color: #e2edff;
+  background: #0c213cf7;
+  border: 1rem solid #90b8e269;
+  border-radius: 9rem;
+  padding: 9rem 13rem;
+  font:
+    600 17rem 'Leelawadee UI',
+    Tahoma,
+    sans-serif;
+  cursor: pointer;
+  outline-color: #ffdc90;
+  color-scheme: dark;
+}
+.filterRow select:hover,
+.filterRow .filtering,
+.clearFilters:hover {
+  border-color: #e4bc71;
+  color: var(--gold);
+}
+.clearFilters {
+  background: #152f50;
+}
+.vaultLayout,
+.slotGrid {
+  display: grid;
+  grid-template-columns: 1fr 414rem;
+  gap: 22rem;
+  min-height: 0;
+  flex: 1;
+}
+.bagList {
+  justify-content: space-between;
+  gap: 11rem;
+}
+.gearGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: repeat(3, 1fr);
+  gap: 13rem;
+  flex: 1;
+  min-height: 0;
+}
+.gearTile,
+.farmRow,
+.chooseSet,
+.receiver {
+  border: 1rem solid #85acd35e;
+  border-radius: 12rem;
+  text-align: left;
+  background: linear-gradient(125deg, #193859f7, #0b1d3af7 88%);
+  gap: 13rem;
+  justify-content: flex-start;
+  padding: 10rem 12rem;
+  min-height: 0;
+  min-width: 0;
+  overflow: hidden;
+}
+.gearTile:hover,
+.farmRow:hover,
+.chooseSet:hover,
+.receiver:hover {
+  border-color: #b2d4eb;
+}
+.gearTile.chosen,
+.farmRow.chosen,
+.chooseSet.chosen,
+.nowWorn {
+  border-color: #ffdc8f;
+  box-shadow:
+    inset 0 0 0 1rem #eabe6b,
+    0 0 17rem #ffd1772b;
+  background: linear-gradient(115deg, #504634, #19304b 80%);
+}
+.gearTile.chosen:before,
+.chooseSet.chosen:before,
+.farmRow.chosen:before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 25%;
+  height: 50%;
+  width: 4rem;
+  background: #ffdc8e;
+  border-radius: 0 4rem 4rem 0;
+  box-shadow: 0 0 13rem #ffbc47;
+}
+.gearTile .itemArt {
+  width: 75rem;
+  height: 75rem;
+}
+.gearTile .itemArt b,
+.relicHead .itemArt b {
+  display: none;
+}
+.gearTile.sealed .itemArt {
+  filter: grayscale(0.8) brightness(0.55);
+}
+.tileText {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 6rem;
+}
+.tileText > b {
+  font-size: 17.5rem;
+  color: #fff2d8;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.tileText > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 15rem;
+}
+.tileText small {
+  color: #acbfd8;
+  font-size: 13rem;
+}
+.tileFoot {
+  border-top: 1rem solid #92baff30;
+  padding-top: 6rem;
+  color: #ccd9ee;
+  gap: 5rem;
+}
+.tileFoot strong {
+  font-size: 15rem;
+  border-radius: 5rem;
+  font-weight: 700;
+  background: #0a172a9e;
+  padding: 0 7rem;
+}
+.tileFoot strong.upgraded {
+  color: #ffe2a1;
+  background: #83573177;
+}
+.tileFoot > span {
+  display: flex;
+  gap: 6rem;
+  align-items: center;
+}
+.tileFoot .face {
+  width: 24rem;
+  height: 24rem;
+  border-radius: 50%;
+  border: 1rem solid #fecb89;
+}
+.listFoot,
+.baseStats,
+.farmPower,
+.oddsTitle,
+.payout {
+  justify-content: space-between;
+}
+.listFoot {
+  color: #c2d7ed;
+  padding-inline: 3rem;
+}
+.listFoot small {
+  font-size: 16rem;
+}
+.pager {
+  gap: 14rem;
+  color: #f4e4c6;
+  font-size: 16rem;
+}
+.pager button {
+  width: 34rem;
+  height: 34rem;
+  background: #0f2341bf;
+}
+.itemDetail,
+.farmTarget {
+  justify-content: space-between;
+  padding: 17rem 20rem;
+  gap: 6rem;
+  background: linear-gradient(#142b4bf7, #0a1e39fa);
+  border-color: #bda176b0;
+}
+.relicHead {
+  gap: 19rem;
+  background: radial-gradient(
+    ellipse at left top,
+    color-mix(in srgb, var(--grade) 12%, transparent),
+    transparent 85%
+  );
+  margin: -17rem -20rem 0;
+  padding: 16rem 18rem 12rem;
+  border-bottom: 1rem solid #87abe034;
+}
+.relicHead b {
+  display: block;
+  font-size: 21rem;
+  color: #ffe4ae;
+}
+.relicHead small {
+  display: block;
+  font-size: 15rem;
+  color: #d4e7ff;
+}
+.relicHead > div {
+  font-size: 16rem;
+  line-height: 1.56;
+}
+.relicHead .itemArt {
+  width: 85rem;
+  height: 85rem;
+}
+.grade {
+  font-weight: bold;
+}
+.baseStats,
+.subTitle {
+  font-size: 16rem;
+  color: #a4bfdb;
+}
+.baseStats small {
+  font-size: inherit;
+}
+.baseStats b {
+  font-size: 17rem;
+  color: #f2e6ca;
+}
+.rolls {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6rem;
+}
+.rolls > span {
+  font-size: 16rem;
+  padding: 4rem 11rem;
+  background: #071831b5;
+  border-radius: 6rem;
+  color: #c5d7f0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 32rem;
+}
+.rolls b {
+  color: #84ebcb;
+}
+.rolls .basicItem {
+  grid-column: span 2;
+  justify-content: center;
+}
+.itemDetail .setInfo {
+  gap: 10rem;
+  font-size: 15rem;
+  background: #3c54753b;
+}
+.forgeHint,
+.unlockInfo {
+  text-align: center;
+  color: #b9d0ef;
+  font-size: 15.5rem;
+}
+.unlockInfo {
+  padding-block: 24rem;
+}
+.itemActions button {
+  min-height: 44rem;
+}
+.emptyBag {
+  align-items: center;
+  justify-content: center;
+  gap: 16rem;
+  flex: 1;
+}
+.emptyBag .art {
+  width: 97rem;
+  height: 97rem;
+}
+.emptyBag b {
+  font-size: 26rem;
+  color: #ffde97;
+}
+.emptyBag p {
+  color: #c9dcf8;
+}
+.panel.locker {
+  width: 1140rem;
+  padding: 23rem 30rem 30rem;
+}
+.locker .ornate {
+  margin-bottom: 16rem;
+}
+.slotGrid {
+  height: min(505rem, calc(var(--gh) - 168rem));
+  grid-template-columns: 1fr 443rem;
+}
+.slotGrid .gearGrid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.slotGrid .gearTile .itemArt {
+  width: 83rem;
+  height: 83rem;
+}
+.slotGrid .tileText > b {
+  font-size: 18rem;
+}
+.slotGrid .ratingDiff {
+  font-size: 17rem;
+}
+.slotGrid .ratingDiff b {
+  font-size: 20rem;
+}
+.panel.giveBox {
+  width: 890rem;
+}
+.receivers {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12rem;
+  margin-top: 20rem;
+}
+.receiver .face,
+.teamPeople .face {
+  width: 52rem;
+  height: 59rem;
+  border: 1rem solid #e9c587;
+  border-radius: 7rem;
+}
+.receiver b,
+.receiver small {
+  display: block;
+}
+.receiver b {
+  font-size: 18rem;
+  color: #ffdfab;
+}
+.receiver small {
+  font-size: 15rem;
+  color: #bfd1ea;
+}
+.farmLayout {
+  display: grid;
+  grid-template-columns: 272rem 1fr 360rem;
+  gap: 20rem;
+}
+.farmRoutes {
+  gap: 10rem;
+}
+.farmRoutes h3,
+.farmTarget h3 {
+  color: #ffe5b0;
+  font-size: 21rem;
+}
+.farmRoutes h3 {
+  padding-left: 5rem;
+  text-shadow: 1rem 2rem 4rem #001632;
+}
+.farmRow {
+  flex: 1;
+  padding: 10rem 14rem;
+  gap: 16rem;
+}
+.roman {
+  font: bold 23rem var(--serif);
+  color: #e8cd8b;
+  width: 40rem;
+  text-align: center;
+  text-shadow: 0 0 8rem #ffd97b45;
+}
+.farmRow b,
+.chooseSet b {
+  display: block;
+  font-size: 20rem;
+}
+.farmRow small,
+.chooseSet small {
+  color: #c7daf2;
+  display: block;
+  font-size: 15rem;
+  margin-top: 2rem;
+}
+.farmRow > svg,
+.chooseSet > svg {
+  margin-left: auto;
+  color: #ffdf9d;
+}
+.farmScene {
+  overflow: hidden;
+}
+.farmBackdrop.art {
+  flex: 1;
+  min-height: 0;
+  background-size: cover;
+  position: relative;
+  background-position: 50% 52%;
+}
+.farmBackdrop:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(155deg, #031329cb, transparent 48%), linear-gradient(0deg, #0a1d39, transparent 29%);
+}
+.farmTitle,
+.farmPack {
+  position: absolute;
+  z-index: 1;
+}
+.farmTitle {
+  top: 19rem;
+  left: 26rem;
+  text-shadow: 0 2rem 7rem #030e2c;
+}
+.farmTitle small {
+  font-size: 17rem;
+  color: #ffe1a9;
+  font-weight: 700;
+}
+.farmTitle h2 {
+  font-size: 31rem;
+}
+.farmPack {
+  inset: 23% 3% 3%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+}
+.mobView {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  height: 78%;
+  width: 30%;
+  gap: 8rem;
+}
+.mobView.bossView {
+  height: 100%;
+  width: 38%;
+}
+.mobView .art {
+  height: 100%;
+  width: 100%;
+  background-position: bottom center;
+  filter: drop-shadow(0 7rem 6rem #06112799);
+}
+.mobView small {
+  display: flex;
+  align-items: center;
+  gap: 7rem;
+  background: #05132dd9;
+  padding: 3rem 12rem;
+  border-radius: 16rem;
+  font-size: 15rem;
+  white-space: nowrap;
+}
+.farmPower {
+  padding: 13rem 21rem;
+  border-bottom: 1rem solid #6fa6e440;
+  color: #cbdff8;
+  font-size: 17rem;
+}
+.farmPower b {
+  font: bold 20rem Georgia;
+  margin-left: 6rem;
+}
+.oddsTitle {
+  padding: 13rem 21rem 8rem;
+}
+.oddsTitle .textbtn {
+  font-size: 16rem;
+  color: #a5d6ff;
+}
+.odds {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: 0 20rem 19rem;
+  gap: 9rem;
+}
+.odds > div {
+  text-align: center;
+  border-radius: 8rem;
+  border: 1rem solid color-mix(in srgb, currentColor 30%, transparent);
+  background: color-mix(in srgb, currentColor 8%, #061a32);
+  padding: 6rem 4rem;
+  font-size: 15rem;
+}
+.odds b {
+  font: 700 22rem Georgia;
+  display: block;
+}
+.farmTarget {
+  padding: 18rem;
+}
+.chooseSet {
+  width: 100%;
+  padding: 7rem 12rem;
+  gap: 11rem;
+  flex: 1;
+  max-height: 78rem;
+}
+.chooseSet .art {
+  width: 54rem;
+  height: 54rem;
+}
+.chooseSet b {
+  font-size: 18rem;
+}
+.chooseSet small {
+  font-size: 14rem;
+}
+.previewGear {
+  display: flex;
+  gap: 3rem;
+}
+.previewGear .art {
+  width: 29rem;
+  height: 32rem;
+}
+.payout {
+  padding: 9rem 3rem;
+  font-size: 16rem;
+  color: #d4e5ff;
+}
+.rateLevel {
+  display: grid;
+  grid-template-columns: 2fr repeat(4, 1fr);
+  padding: 9rem;
+  font-size: 17rem;
+  text-align: center;
+  border-bottom: 1rem solid #c5e2ff29;
+}
+.rateLevel b:first-child {
+  text-align: left;
+}
+.rateLevel.current {
+  background: #51709957;
+}
+.ratePanel p {
+  font-size: 16rem;
+  margin: 14rem 0;
+}
+.rangeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8rem;
+}
+.rangeGrid > div {
+  padding: 8rem 14rem;
+  background: #06152d7d;
+  border-radius: 8rem;
+}
+.rangeGrid small {
+  display: block;
+  font-size: 15rem;
+}
+.dropHero {
+  gap: 26rem;
+  justify-content: center;
+  padding: 19rem 8rem;
+  background: radial-gradient(ellipse, color-mix(in srgb, var(--grade) 18%, transparent), transparent 75%);
+  margin: 12rem 0;
+  border-block: 1rem solid #bfdbff3d;
+}
+.dropHero .itemArt {
+  height: 105rem;
+  width: 105rem;
+  animation: pop 0.4s ease-out;
+  box-shadow: 0 0 20rem color-mix(in srgb, var(--grade) 35%, transparent);
+}
+.panel .dropHero h3 {
+  font-size: 26rem;
+  margin: 0 0 10rem;
+}
+.farmResult .subTitle {
+  margin: 12rem 0 5rem;
+}
+.farmResult .baseStats {
+  margin-top: 20rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .mobView .art {
+    transform-origin: bottom;
+    animation: stance 3.4s infinite ease-in-out;
+  }
+  .mobView:nth-child(2) .art {
+    animation-delay: -1.3s;
+  }
+  .mobView:nth-child(3) .art {
+    animation-delay: -2.6s;
+  }
+}
+.noIdle .mobView .art {
+  animation: none;
+}
+.compact .vaultBody,
+.compact .bagList,
+.compact .gearGrid,
+.compact .farmRoutes {
+  gap: 8rem;
+}
+.compact .filterRow select,
+.compact .clearFilters {
+  padding-block: 5rem;
+}
+.compact .gearTile {
+  padding: 6rem 11rem;
+  gap: 10rem;
+}
+.compact .gearTile .itemArt {
+  height: 62rem;
+  width: 62rem;
+}
+.compact .tileText {
+  gap: 3rem;
+}
+.compact .tileFoot {
+  padding-top: 3rem;
+}
+.compact .itemDetail {
+  padding: 10rem 14rem;
+  gap: 3rem;
+}
+.compact .relicHead {
+  margin: -10rem -14rem 0;
+  padding: 8rem 14rem;
+}
+.compact .relicHead .itemArt {
+  width: 66rem;
+  height: 66rem;
+}
+.compact .rolls span {
+  padding: 2rem 10rem;
+  min-height: 27rem;
+}
+.compact .farmRow {
+  padding: 5rem 12rem;
+}
+.compact .farmTarget {
+  padding: 12rem;
+}
+.compact .chooseSet {
+  padding: 3rem 9rem;
+}
+.compact .farmPower,
+.compact .oddsTitle {
+  padding: 8rem 16rem;
+}
+.compact .odds {
+  margin-bottom: 12rem;
+}
+.compact .payout {
+  padding: 3rem;
+}
+.compact .mobView {
+  height: 73%;
+}
+.compact .bossView {
+  height: 100%;
+}
+.compact .farmPack {
+  top: 27%;
+}
+.panel.teamBook {
+  width: 1010rem;
+  padding: 24rem 35rem 30rem;
+}
+.plans {
+  display: grid;
+  grid-template-columns: 248rem 1fr;
+  gap: 28rem;
+}
+.plans > div {
+  display: flex;
+  flex-direction: column;
+  gap: 9rem;
+  justify-content: space-between;
+}
+.planChoice {
+  flex: 1;
+  display: flex;
+  align-items: flex-start;
+  flex-direction: column;
+  gap: 0;
+  background: #07183191;
+  border: 1rem solid #56739477;
+  padding: 8rem 15rem;
+  border-radius: 9rem;
+}
+.planChoice small,
+.teamPeople small {
+  color: #b7cfee;
+  font-size: 15rem;
+}
+.planChoice.chosen {
+  border-color: var(--gold);
+  background: linear-gradient(110deg, #755c3670, #1e3759);
+  color: var(--gold);
+}
+.teamPeople {
+  gap: 14rem;
+  justify-content: center;
+  margin-bottom: 4rem;
+}
+.teamPeople > span {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 64rem 1fr;
+  align-items: center;
+  gap: 0 10rem;
+  background: #07183199;
+  border: 1rem solid #91b1cc54;
+  border-radius: 10rem;
+  overflow: hidden;
+}
+.teamPeople .face {
+  width: 64rem;
+  height: 76rem;
+  border: 0;
+  border-radius: 0;
+  grid-row: span 2;
+}
+.teamPeople b {
+  align-self: end;
+  color: #ffe4b2;
+}
+.teamPeople small {
+  align-self: start;
+}
+.planDetails p {
+  font-size: 17rem;
+  line-height: 1.55;
+}
+.planDetails p b {
+  color: #ffe6b9;
+  margin-right: 6rem;
+}
+.planDetails p .mint {
+  color: #83f2ca;
+}
+.planDetails p .red {
+  color: #ffac96;
+}
+.compact .planDetails p {
+  font-size: 16rem;
+}
+.compact .planChoice {
+  padding-block: 6rem;
+}
+
+/* The same two mode selectors appear on a hero, in inventory and inside the equipment windows. */
+.gearModes {
+  display: grid;
+  grid-template-columns: 1fr 1.12fr;
+  padding: 3rem;
+  gap: 3rem;
+  border: 1rem solid #82a2cc6b;
+  background: #07162cea;
+  border-radius: 11rem;
+  width: 244rem;
+  flex: none;
+}
+.gearModes button {
+  border: 1rem solid transparent;
+  color: #bdd0e8;
+  border-radius: 8rem;
+  padding: 5rem 6rem;
+  gap: 6rem;
+  font-size: 16rem;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.gearModes button:hover {
+  background: #21416a;
+  color: white;
+}
+.gearModes .chosen,
+.gearModes .chosen:hover {
+  color: #ffe3a5;
+  background: linear-gradient(135deg, #5a4735, #352e31);
+  border-color: #f4c77c;
+}
+.gearModes .chosen:last-child {
+  color: #a5f6ee;
+  background: linear-gradient(135deg, #175052, #123348);
+  border-color: #56d8c7;
+}
+.gearModes button:disabled {
+  opacity: 0.8;
+}
+.kitHeader {
+  justify-content: space-between;
+  gap: 8rem;
+}
+.kitHeader small {
+  color: #c4d8eb;
+  font-weight: 600;
+  font-size: 16rem;
+}
+.attributes:has(.kitHeader) {
+  gap: 9rem;
+  padding-block: 15rem;
+}
+.kitControls {
+  gap: 7rem;
+}
+.kitControls button {
+  font-size: 17rem;
+  white-space: nowrap;
+  padding-inline: 6rem;
+}
+.kitControls button:first-child {
+  flex: 0.73;
+}
+.kitControls button:last-child {
+  flex: 1.26;
+}
+.kitControls button:nth-child(2):enabled,
+.bagActions [data-do='stripMode']:enabled {
+  color: #ffdeb1;
+}
+.locker > .gearModes {
+  position: absolute;
+  left: 30rem;
+  top: 21rem;
+}
+.giveMode > .gearModes {
+  margin: 0 auto 12rem;
+}
+.giveMode .receivers {
+  max-height: calc(var(--gh) - 306rem);
+  overflow: auto;
+  padding: 3rem;
+}
+.vault .filterRow {
+  grid-template-columns: 244rem repeat(4, minmax(0, 1fr)) 1.06fr 72rem;
+  gap: 9rem;
+}
+.vault .filterRow select {
+  min-width: 0;
+  padding-inline: 9rem;
+}
+.vault .ribbon {
+  gap: 14rem;
+}
+.vault .bagCounts {
+  gap: 4rem;
+  margin: 0;
+}
+.vault .bagCounts button {
+  padding-inline: 9rem;
+}
+.vault .bagActions {
+  gap: 9rem;
+}
+.vault .bagActions button {
+  padding-inline: 13rem;
+}
+.relicHead small:has(.modeOwner) {
+  font-size: 13rem;
+  white-space: nowrap;
+  color: #b9cde1;
+}
+.relicHead .modeOwner {
+  color: #ffdf94;
+  font-weight: bold;
+}
+.stripSummary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10rem;
+  border-block: 1rem solid #fbdca344;
+  padding: 14rem;
+  margin-bottom: 18rem;
+  color: #ffdb90;
+  background: #081b34b0;
+  font-weight: 700;
+}
+.stripBox p b {
+  color: #fff4e1;
+}
+.compact .attributes:has(.kitHeader) {
+  padding-block: 8rem;
+  gap: 5rem;
+}
+.compact .gearModes button {
+  padding-block: 3rem;
+}
+.compact .kitControls button {
+  padding-block: 6rem;
+}

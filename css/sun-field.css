@@ -1,0 +1,400 @@
+/* Raid staging mirrors the canvas camera. Room for a cast warning over the boss. */
+.statuses .ember {
+  background: linear-gradient(#ac4317, #6e2206);
+  border-color: #ffb455;
+  color: #ffe6a0;
+}
+.statuses .moonTag { background:#43216a; color:#ffedfd; border-color:#dc9afe; }
+.statuses .tempoTag { background:#093968; color:#b6ffff; border-color:#68d6ea; }
+#board .statuses:has(.moonTag,.tempoTag) i { padding-inline:3rem; }
+.elementEmbers.lunaAura i:nth-child(n) {
+  background:transparent;
+  width:15rem; height:15rem;
+  border-radius:50%;
+  box-shadow:inset 4rem -3rem #ffe7ff;
+  filter:drop-shadow(0 0 4rem #c882ff);
+}
+.elementEmbers.lunaAura i:nth-child(even) {
+  background:#a3faff; width:11rem; height:17rem;
+  clip-path:polygon(50% 0,62% 40%,100% 50%,62% 60%,50% 100%,38% 60%,0 50%,38% 40%);
+}
+.statuses .lionWard { background:#172e67; border-color:#ffda74; color:#ffe792; }
+#board .statuses:has(.lionWard) i { padding-inline: 3rem; }
+.elementEmbers.lionAura i:nth-child(n) {
+  height: 15rem; width: 10rem;
+  border-radius: 0;
+  background: linear-gradient(#fffef3,#ffdc69 60%,#ffac23);
+  clip-path: polygon(50% 0,100% 50%,50% 100%,0 50%);
+}
+.lionCrest {
+  position:absolute; right:2%; top:49%; width:32rem; height:39rem;
+  background:linear-gradient(115deg,#fffaca,#e89d16,#ffef93);
+  clip-path:polygon(50% 0,100% 20%,90% 70%,50% 100%,10% 70%,0 20%);
+  pointer-events:none;
+}
+.lionCrest::before,.lionCrest::after {content:''; position:absolute; inset:3rem; clip-path:inherit; background:#164391;}
+.lionCrest::after {inset:8rem 10rem; background:#fff8ad; clip-path:polygon(50% 0,66% 40%,100% 50%,66% 60%,50% 100%,34% 60%,0 50%,34% 40%);}
+.statuses .seed { background: #534219; color: #fff69d; border-color: #ffe28a; }
+.statuses .ward { background: #0a4770; color: #d0ffff; border-color: #6ae6ff; }
+.statuses .nature { background: #29561b; color: #daffab; border-color: #8dc658; }
+#board .statuses:has(.seed, .ward, .nature) i { padding-inline: 4rem; }
+.elementEmbers.leafAura i:nth-child(n) {
+  width: 9rem;
+  height: 15rem;
+  border-radius: 100% 0;
+  background: linear-gradient(45deg,#36f5ab,#fdffa1);
+  box-shadow: 0 0 6rem #87ffb8;
+}
+.statuses .ice {
+  background: #08486b;
+  border-color: #8cefff;
+  color: #dcffff;
+}
+#board .monster .statuses:has(.ember, .ice) {
+  max-width: 214rem;
+  gap: 2rem;
+}
+#board .monster .statuses:has(.ember, .ice) i { padding: 2rem 5rem; }
+#board .eclipseFoe .statuses:has(.ember, .ice) { max-width: 420rem; }
+.statusReport { padding-block: 6rem; border-bottom: 1rem solid #59719766; }
+.statusReport .statuses { justify-content: flex-start; margin-top: 4rem; gap: 5rem; }
+.statusReport .statuses i { font-size: inherit; font-style: normal; padding: 2rem 8rem; }
+.frozenTurn { position: relative; outline: 2rem solid #94faff; }
+.frozenTurn::after {
+  content: '❄';
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: #045987ad;
+  font-size: 25rem;
+}
+#board .frozenUnit .sprite { filter: saturate(.45) drop-shadow(0 0 9rem #52e6ff); }
+#board .frozenUnit .puppet, #board .frozenUnit .sprite, #board .frozenUnit .sprite * {
+  animation-play-state: paused;
+}
+.icePrison {
+  position: absolute;
+  inset: 0 6% -3%;
+  pointer-events: none;
+  background:
+    linear-gradient(65deg, #178fffaa 15%, #ecffffdd 16%, transparent 19% 40%, #eaffff99 41%, transparent 45%),
+    linear-gradient(110deg, #d4ffffbb, #68edff33 40% 60%, #afffffd4 61%, #26b8ef77 68%),
+    linear-gradient(transparent 30%, #22b4ff88 85%, #ebffff);
+  clip-path: polygon(5% 82%,0 37%,23% 52%,30% 6%,45% 30%,63% 0,74% 48%,98% 20%,88% 88%,50% 100%);
+}
+#board .unit.eclipseFoe {
+  --height: min(480rem, calc((var(--gh) - 320rem) * 0.7));
+  width: 580rem;
+}
+#board .eclipseFoe .sprite {
+  margin: 0;
+  width: 100%;
+  filter: drop-shadow(0 8rem 8rem #140c25d9) drop-shadow(0 0 11rem #ac66ff8c);
+}
+#board .eclipseFoe .ground {
+  height: 42rem;
+  left: 20%;
+  right: 20%;
+  bottom: -4rem;
+  border: 1rem solid #f3aafb;
+  background: radial-gradient(ellipse, #140c25ee 12%, #69249ba8 56%, #f49bd38f);
+  box-shadow:
+    0 0 21rem 1rem #be57ff,
+    inset 0 1rem 13rem 1rem #ffabd9;
+}
+#board .eclipseFoe .above {
+  flex-direction: row;
+  justify-content: center;
+  gap: 8rem;
+  width: 100%;
+}
+#board .eclipseFoe .warning,
+#board .eclipseFoe .statuses i {
+  font-size: 15rem;
+  padding: 4rem 10rem;
+}
+#board .eclipseFoe .nameplate {
+  width: 88%;
+  left: 6%;
+  padding: 7rem 17rem 11rem;
+  background: linear-gradient(95deg, #220f36fa, #171026f5);
+  border: 1rem solid #e8b0e7;
+  border-radius: 10rem;
+  top: 7rem;
+  box-shadow:
+    0 5rem 16rem #0d091fb3,
+    inset 0 0 0 3rem #090e2155;
+}
+.eclipseFoe .nameplate .row {
+  gap: 10rem;
+}
+.eclipseFoe .nameplate b {
+  color: #ffe3b9;
+  font-size: 20rem;
+}
+.eclipseFoe .nameplate small {
+  font: bold 17rem Georgia;
+  color: #fff3fa;
+}
+.eclipseLevel {
+  font-weight: 700;
+  font-size: 15rem;
+  color: #f6b7f5;
+}
+.eclipseFoe .nameplate .meter {
+  height: 11rem;
+  border-radius: 5rem;
+}
+.eclipseFoe .meter i {
+  background:
+    linear-gradient(180deg, #fff9, transparent 45%), linear-gradient(90deg, #b42367, #f34e62, #ff9365);
+}
+#board .eclipseFoe .targetBtn {
+  left: 0;
+  width: 100%;
+  height: calc(var(--height) + 79rem);
+}
+/* Awakening aura. The silhouette and moving embers inherit the element color. */
+#board .awakenedUnit:not(.fallen) .sprite {
+  filter: drop-shadow(0 0 2rem #fffdc8) drop-shadow(0 0 5rem var(--aura)) drop-shadow(0 0 11rem var(--aura));
+}
+#board .awakenedUnit:not(.fallen) .ground {
+  border: 2rem solid color-mix(in srgb, var(--aura) 50%, white);
+  box-shadow:
+    inset 0 0 12rem var(--aura),
+    0 0 13rem var(--aura);
+  background: radial-gradient(ellipse, #ffed9cbc, #2917304d 69%);
+}
+#board .awakenedUnit.acting .ground {
+  border-color: #fffaac;
+  box-shadow:
+    0 0 12rem #ffef8d,
+    inset 0 0 12rem var(--aura);
+}
+.elementEmbers {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse 48% 82% at 50% 79%, var(--aura) 6%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 20%, #000 88%, transparent);
+}
+.elementEmbers::before,
+.elementEmbers::after {
+  content: '';
+  position: absolute;
+  inset: 24% 13% 4%;
+  border-radius: 50%;
+  border-inline: 2rem solid color-mix(in srgb, var(--aura) 44%, #fff);
+  box-shadow:
+    0 0 11rem var(--aura),
+    inset 0 -10rem 15rem var(--aura);
+  animation: sunSweep 2s ease-out infinite;
+  opacity: 0;
+}
+.elementEmbers::after {
+  animation-delay: -1s;
+}
+@keyframes sunSweep {
+  from {
+    transform: translateY(22%) scale(0.82, 0.43);
+  }
+  36% {
+    opacity: 0.89;
+  }
+  to {
+    transform: translateY(-5%) scale(1.22, 1.26);
+  }
+}
+.elementEmbers i {
+  position: absolute;
+  bottom: 0;
+  width: 7rem;
+  height: 17rem;
+  background: linear-gradient(180deg, transparent, var(--aura), #fff2c4);
+  border-radius: 90% 8% 60% 50%;
+  box-shadow: 0 1rem 9rem var(--aura);
+  animation: sunLift 1.5s ease-out var(--delay) infinite;
+}
+.elementEmbers i:nth-child(3n) {
+  height: 29rem;
+  width: 11rem;
+  animation-duration: 1.9s;
+}
+.elementEmbers i:nth-child(2n) {
+  height: 5rem;
+  width: 5rem;
+  background: #fffacc;
+  border-radius: 50%;
+}
+@keyframes sunLift {
+  from {
+    transform: translateY(8rem) scale(0.4);
+    opacity: 0;
+  }
+  22% {
+    opacity: 1;
+  }
+  45% {
+    transform: translate(var(--sway), calc(var(--height) * -0.41)) rotate(19deg);
+  }
+  to {
+    transform: translate(0, calc(var(--height) * -1)) scale(0.25) rotate(-6deg);
+    opacity: 0;
+  }
+}
+.orderface.orderAwake {
+  border-color: #cd87ff;
+  box-shadow: 0 0 8rem #b573ff99;
+}
+.awakenedUnit .nameplate b {
+  color: #edbdff;
+}
+.meter.solarMeter {
+  height: 6rem;
+  border-radius: 4rem;
+  background: #361954;
+}
+.nameplate .meter.solarMeter {
+  height: 4rem;
+  margin-top: 2rem;
+}
+.meter.solarMeter i {
+  background: linear-gradient(90deg, #8d38e3, #bf6cff, #efa7ff);
+}
+.solarMeter.ready {
+  box-shadow: 0 0 6rem #cb79fecc;
+}
+.elementEmbers.tideBubbles i {
+  width: 10rem;
+  height: 10rem;
+  border: 1rem solid #adfdff;
+  border-radius: 50%;
+  background: radial-gradient(circle at 28% 25%, #fff 10%, transparent 28%, #1dc4ff66 67%, #d9ffff);
+  box-shadow: 0 0 6rem #44eeff;
+}
+.elementEmbers.tideBubbles i:nth-child(even) { width: 6rem; height: 6rem; }
+.solarKit.duelbar {
+  padding: 0 22rem;
+  gap: 18rem;
+}
+.solarKit .activebio {
+  min-width: 264rem;
+}
+.solarKit .activebio span {
+  margin-top: 1rem;
+}
+.solarKit .activebio .meter {
+  margin-top: 2rem;
+}
+.solarKit .activebio .solarText {
+  color: #e4b4ff;
+}
+.solarKit .skillrow {
+  grid-template-columns: 0.94fr 1.18fr 1.18fr 0.82fr 1.24fr;
+  gap: 9rem;
+}
+.solarKit .skill {
+  padding: 8rem 12rem;
+  min-height: 117rem;
+  align-items: flex-start;
+}
+.solarKit .skilldesc {
+  width: 100%;
+  gap: 4rem;
+}
+.solarKit .skilldesc small {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.solarKit .skilldesc b {
+  display: flex;
+  gap: 7rem;
+  align-items: center;
+  font-size: 19rem;
+  color: #fff1c5;
+}
+.solarKit .s1 b svg {
+  color: var(--aura);
+}
+.solarKit .skilldesc > span {
+  font-size: 14.5rem;
+  line-height: 1.35;
+}
+.solarKit .s4 {
+  border-color: #b172ff;
+  background: linear-gradient(115deg, #512c78, #221943 78%);
+}
+.solarKit .s4 .solarMeter {
+  margin-top: 0;
+  height: 5rem;
+}
+.solarKit .s4:disabled {
+  opacity: 0.87;
+  filter: none;
+}
+.solarKit .s4 .skilldesc small,
+.solarKit .s4 .skilldesc b {
+  color: #ecbcff;
+}
+.solarKit .s4.charged {
+  background: linear-gradient(100deg, #6f28af, #432283 63%, #7233b9);
+  border-color: #f1c0ff;
+  animation: sunReady 1.1s ease-in-out alternate infinite;
+}
+.solarKit .s4.charged .skilldesc b {
+  color: white;
+}
+.solarKit .s4.charged .skilldesc small i {
+  color: #ffe98e;
+}
+@keyframes sunReady {
+  to {
+    box-shadow:
+      inset 0 0 20rem #ebc1ff88,
+      0 0 14rem #be6cf8c7;
+  }
+}
+.sunPrize {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25rem;
+  padding: 14rem;
+  margin: 20rem 0;
+  font-size: 23rem;
+  font-weight: 700;
+  color: #ecc6ff;
+  background: radial-gradient(ellipse at 36% 60%, #722eae50, transparent 60%), #06142a9c;
+  border-block: 1rem solid #d397ea60;
+  border-radius: 10rem;
+}
+.sunPrize .art {
+  width: 100rem;
+  height: 100rem;
+  filter: drop-shadow(0 0 12rem #bc62ff99);
+}
+.sunPrize b {
+  font: bold 29rem Georgia;
+  color: var(--gold);
+  margin-left: 6rem;
+}
+.sunPrize small {
+  display: block;
+  font-size: 17rem;
+  margin-top: 6rem;
+}
+.noIdle .solarKit .s4.charged {
+  animation: none;
+}
+.noIdle .elementEmbers i,
+.noIdle .elementEmbers::before,
+.noIdle .elementEmbers::after {
+  display: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .elementEmbers i {
+    display: none;
+  }
+}

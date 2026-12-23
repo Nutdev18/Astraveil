@@ -1,0 +1,32 @@
+.currencyLinks { gap: 7rem; }
+.currencyLinks button { padding: 5rem 10rem; font-size: 16rem; }
+.currencyStage { position: relative; isolation: isolate; height: min(395rem, calc(var(--gh) - 315rem)); overflow: hidden; color: #edf4ff; }
+.currencyBackdrop { position: absolute; inset: 0; z-index: -2; background-size: cover; background-position: center; }
+.currencyStage::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#091527ed,#0c1629bc 35%,transparent 70%); }
+.currencyIntro { position: absolute; inset: 19rem auto 19rem 28rem; width: 43%; display: flex; flex-direction: column; align-items: flex-start; gap: 8rem; }
+.currencyIntro h1 { font-size: 34rem; color: var(--gold); }
+.currencyIntro p { font-size: 18rem; }
+.currencyReward { display: flex; align-items: center; gap: 12rem; background: #0a1a32cc; padding: 9rem 15rem; border-radius: 9rem; }
+.currencyIntro .row .art { width: 54rem; height: 54rem; border-radius: 7rem; }
+.currencyIntro button { height: 40rem; }
+.currencyMonsters { position: absolute; right: 3%; top: 12%; bottom: 8%; width: 53%; display: flex; align-items: center; justify-content: space-evenly; }
+.currencyMonsters > div { text-align: center; width: 48%; }
+.currencyMonsters .art { width: 100%; height: 220rem; background-size: contain; background-position: center; animation: currencyFloat 3s ease-in-out infinite; }
+.currencyMonsters b { display: inline-block; background: #091a32dc; padding: 7rem 16rem; border-radius: 8rem; }
+@keyframes currencyFloat { 50% { transform: translateY(-7rem); } }
+.currencyTierRow { display: grid; grid-template-columns: repeat(5,1fr); gap: 9rem; margin: 12rem 0; }
+.currencyTier { height: 83rem; flex-direction: column; gap: 2rem; }
+.currencyTier.chosen { border-color: #f9d372; background: linear-gradient(#584932,#25344b); }
+.currencyTier small { font-size: 14rem; }
+.currencyActions { justify-content: center; gap: 11rem; }
+.currencyActions button { min-width: 210rem; }
+.currencyInput { display: flex; justify-content: center; align-items: center; gap: 14rem; margin: 22rem; }
+.currencyInput input { width: 125rem; padding: 8rem; background: #091a32; border: 1rem solid #e1c37a; border-radius: 6rem; }
+.currencyProgress { height: 12rem; background: #071326; border-radius: 9rem; margin: 22rem 0; overflow: hidden; }
+.currencyProgress i { display: block; height: 100%; background: linear-gradient(90deg,#d49d44,#ffe9a8); transition: width .2s; }
+.currencyCounts { display: grid; grid-template-columns: repeat(3,1fr); gap: 10rem; text-align: center; }
+.currencyCounts div { padding: 12rem; background: #091a32; border-radius: 8rem; }
+.currencyCounts b { display: block; font-size: 26rem; color: var(--gold); }
+.compact .currencyIntro { gap: 4rem; }
+.compact .currencyMonsters .art { height: 160rem; }
+.compact .currencyIntro .row .art { width: 40rem; height: 40rem; }

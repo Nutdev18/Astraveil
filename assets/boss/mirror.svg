@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="192" height="192"><defs>
+  <linearGradient id="metal" x2="0.2" y2="1"><stop stop-color="#fff8cf"/><stop offset=".31" stop-color="#efba5c"/><stop offset=".54" stop-color="#fffcd6"/><stop offset=".8" stop-color="#d38d39"/><stop offset="1" stop-color="#fff1b2"/></linearGradient>
+  <radialGradient id="gem" cy=".32" r=".72"><stop stop-color="#d197ff"/><stop offset=".6" stop-color="#381565"/><stop offset="1" stop-color="#0d0921"/></radialGradient></defs>
+  <g stroke="url(#metal)" stroke-linejoin="round" fill="url(#metal)">
+  <path d="M64 2L78 12 99 15 113 37 126 64 114 90 99 113 78 116 64 126 50 116 29 113 14 90 2 64 14 37 29 15 50 12Z" fill="#19152e" stroke-width="2"/>
+  <circle cx="64" cy="64" r="53" fill="url(#gem)" stroke-width="4"/><circle cx="64" cy="64" r="47" fill="none" stroke="#d197ff" stroke-dasharray="2 4"/>
+  <path d="M64 5L69 12 64 19 59 12ZM64 109L69 116 64 123 59 116ZM5 64L12 59 19 64 12 69ZM109 64L116 59 123 64 116 69Z" fill="#d197ff"/>
+  <path d="M64 19L75 30Q94 36 91 64Q89 85 70 93L64 106 58 93Q39 85 37 64Q34 36 53 30Z"/><ellipse cx="64" cy="59" rx="21" ry="28" fill="#421476" stroke="#e7baff" stroke-width="3"/><path d="M64 34L68 54 82 59 68 63 64 83 60 63 46 59 60 54Z" fill="#fff"/><path d="M46 52L58 38M72 79L82 65" stroke="#cd99ff" stroke-width="3"/></g></svg>

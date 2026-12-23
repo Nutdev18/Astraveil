@@ -1,0 +1,377 @@
+/* Saved lineups and elemental reference */
+.panel.squadBook,
+.panel.resonanceGuide {
+  width: 1100rem;
+  padding: 22rem 32rem 28rem;
+}
+.squadBook .ornate,
+.resonanceGuide .ornate {
+  margin-bottom: 12rem;
+}
+.squadHelp,
+.squadTitle,
+.squadDetails,
+.squadButtons,
+.squadFaces,
+.squadFaces > div,
+.squadDetails > span,
+.squadDetails > strong,
+.squadHelp > span,
+.resonanceNote,
+.resonanceNote b,
+.rowGuide b,
+.bonusCounts > span {
+  display: flex;
+  align-items: center;
+  gap: 7rem;
+}
+.squadHelp {
+  gap: 18rem;
+  margin-bottom: 14rem;
+  color: #cfdaed;
+  font-size: 17rem;
+}
+.squadHelp span:first-child {
+  margin-right: auto;
+}
+.squadHelp .rearTag,
+.rowGuide article:last-child b {
+  color: #92dbff;
+}
+.squadHelp .frontTag,
+.rowGuide article:first-child b {
+  color: var(--gold);
+}
+.squadGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15rem;
+}
+.squadCard {
+  position: relative;
+  min-height: 216rem;
+  border: 1rem solid #7eafd769;
+  border-radius: 12rem;
+  background: linear-gradient(151deg, #24476b, #102743);
+  padding: 13rem 16rem 16rem;
+}
+.squadCard.squadCurrent {
+  border-color: #fedd9c;
+  box-shadow:
+    inset 0 0 0 2rem #ffcd651f,
+    0 0 12rem #ffd27b20;
+  background: linear-gradient(135deg, #3b485b, #142846 70%);
+}
+.squadTitle {
+  gap: 6rem;
+}
+.squadTitle > b {
+  font-size: 19rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  flex: 1;
+}
+.squadIndex {
+  font: bold 17rem Georgia;
+  color: var(--gold);
+  border: 1rem solid #e1c18473;
+  background: #0c1c30;
+  border-radius: 7rem;
+  padding: 5rem 7rem;
+}
+.squadTool {
+  color: #cde3ff;
+  border-radius: 7rem;
+  background: #081c34aa;
+  width: 30rem;
+  height: 30rem;
+}
+.squadTool:hover {
+  background: #38577e;
+}
+.squadTool.deleteTool:hover {
+  background: #7e3941;
+}
+.squadFaces {
+  gap: 11rem;
+  justify-content: center;
+  margin: 12rem 0;
+}
+.squadFaces > div {
+  gap: 6rem;
+}
+.squadFaces > div + div {
+  border-left: 1rem solid #e1c18483;
+  padding-left: 11rem;
+}
+.squadFace {
+  display: block;
+  position: relative;
+}
+.squadFace > .face {
+  width: 50rem;
+  height: 57rem;
+  border: 1.5rem solid #75d4ff;
+  border-radius: 7rem;
+  background-position: center top;
+}
+.squadFaces > div + div .face {
+  border-color: var(--gold);
+}
+.squadFace .element {
+  position: absolute;
+  bottom: 2rem;
+  left: 2rem;
+}
+.squadDetails {
+  font-size: 16rem;
+  line-height: 1.2;
+  color: #d6e9ff;
+  justify-content: space-between;
+}
+.squadDetails strong {
+  color: var(--gold);
+  font: 700 18rem Georgia;
+}
+.squadDetails .ico {
+  color: var(--gold);
+}
+.squadButtons {
+  margin-top: 13rem;
+  gap: 9rem;
+}
+.squadButtons > * {
+  padding: 3rem 7rem;
+  min-height: 36rem;
+  flex: 1;
+  font-size: 16rem;
+}
+.squadButtons .squadUsed:disabled {
+  color: #9efbd4;
+  background: #12363d;
+  border: 1rem solid #5ce8bd7a;
+  border-radius: 7rem;
+  opacity: 1;
+}
+.blankSquad {
+  flex-direction: column;
+  gap: 6rem;
+  border: 1rem dashed #779ac5;
+  background: #06173166;
+  color: #deebff;
+}
+.blankSquad .squadIndex {
+  position: absolute;
+  top: 13rem;
+  left: 16rem;
+  border-color: #7699c85e;
+  color: #a5c6e9;
+}
+.emptyPlus {
+  border: 1rem solid #7398bd66;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font: 33rem Georgia;
+  width: 46rem;
+  height: 46rem;
+  background: #1f3d5d;
+  color: #cce2ff;
+  margin-bottom: 4rem;
+}
+.blankSquad:hover {
+  background: #1a3856;
+  border-color: var(--gold);
+}
+.blankSquad:hover .emptyPlus {
+  color: var(--gold);
+  border-color: var(--gold);
+}
+.squadSample {
+  border: 1rem solid #547ba6;
+  border-radius: 10rem;
+  padding: 6rem 28rem 16rem;
+  background: #0418319c;
+  margin-bottom: 18rem;
+}
+.squadSample .squadFace .face {
+  width: 70rem;
+  height: 78rem;
+}
+.teamNameInput {
+  margin-top: 20rem;
+  display: flex;
+  align-items: center;
+  gap: 18rem;
+  color: #ffe5b2;
+  font-weight: bold;
+}
+.teamNameInput input {
+  flex: 1;
+  border: 1rem solid #547ba6;
+  background: #05182f;
+  color: white;
+  border-radius: 7rem;
+  padding: 10rem 14rem;
+  min-width: 0;
+}
+.rowGuide {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14rem;
+}
+.rowGuide article {
+  border: 1rem solid #debb784d;
+  border-radius: 10rem;
+  padding: 12rem 17rem;
+  background: linear-gradient(135deg, #89633129, #14274066);
+  color: #e1edff;
+  font-size: 16.5rem;
+}
+.rowGuide article:last-child {
+  border-color: #88dcff4d;
+  background: linear-gradient(135deg, #2465824a, #14274066);
+}
+.rowGuide b {
+  font-size: 19rem;
+  margin-bottom: 4rem;
+}
+.resonanceNote {
+  justify-content: space-between;
+  font-size: 16.5rem;
+  color: #c8dbef;
+  margin: 16rem 0 10rem;
+}
+.bonusRow {
+  display: grid;
+  grid-template-columns: 180rem 231rem 1fr 26rem;
+  align-items: center;
+  min-height: 51rem;
+  background: #08203c9c;
+  border: 1rem solid #86b7ea33;
+  border-radius: 7rem;
+  margin: 5rem 0;
+  padding: 5rem 17rem;
+  font-size: 17rem;
+}
+.bonusRow.bonusOn {
+  border-color: #ffdc8c;
+  background: linear-gradient(100deg, #52432dc7, #274763);
+  color: #ffedb9;
+}
+.bonusRow b {
+  color: #ffde9a;
+  font-size: 18rem;
+}
+.bonusCounts {
+  font-weight: bold;
+  line-height: 1.2;
+}
+.bonusCounts > span {
+  gap: 5rem;
+  margin-top: 4rem;
+}
+.bonusCounts i {
+  background: var(--tone);
+  width: 16rem;
+  height: 4rem;
+  border-radius: 4rem;
+  box-shadow: 0 0 6rem color-mix(in srgb, var(--tone) 46%, transparent);
+}
+.squadhead > b,
+.farmPower .currentSquadName {
+  max-width: 156rem;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  overflow: hidden;
+}
+.squadhead .quickSquads,
+.farmLinks .quickSquads {
+  display: inline-flex;
+  align-items: center;
+  gap: 7rem;
+}
+.squadhead .quickSquads {
+  margin-left: auto;
+  font-size: 16rem;
+  color: #ffdf9f;
+  font-weight: 700;
+  padding: 3rem 9rem;
+  border: 1rem solid #fad07c80;
+  border-radius: 7rem;
+  background: #0b1e38db;
+}
+.squadhead .quickSquads + .tiny {
+  margin-left: 0;
+}
+.squadhead .miniResonance {
+  font-size: 15rem;
+  color: #a4f4e2;
+}
+.squad > .row .short:nth-child(4) {
+  margin-left: 6rem;
+}
+.squad .short .rowEmblem {
+  position: absolute;
+  top: 5rem;
+  right: 5rem;
+  display: grid;
+  place-items: center;
+  border-radius: 6rem;
+  width: 21rem;
+  height: 21rem;
+  background: #051a33cc;
+  border: 1rem solid currentColor;
+  color: #9addff;
+}
+.squad .short .rowEmblem.front {
+  color: var(--gold);
+}
+.farmPower .currentSquadName {
+  display: inline-block;
+  vertical-align: bottom;
+  max-width: 154rem;
+}
+.runSetup .squadSetupLink {
+  font-size: 16rem;
+  padding: 4rem 10rem;
+  border: 1rem solid #739fc9;
+  color: #d5efff;
+  background: #0c203b;
+  border-radius: 6rem;
+}
+.runSetup .squadSetupLink b {
+  max-width: 150rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.runSetup .runInput label small {
+  margin-right: 10rem;
+}
+.runSetup .runSquadHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10rem;
+  font-size: 16rem;
+  margin: 10rem 0 0;
+}
+.runSetup .runSquadHead span {
+  color: #a6ecf4;
+}
+.runSetup .runSquadHead + .runTeam {
+  margin-top: 9rem;
+}
+.compact .runSetup .runSquadHead {
+  margin-top: 5rem;
+}
+.compact .runSetup .runSquadHead + .runTeam {
+  margin-top: 5rem;
+}
+.teamPeople > span:nth-child(n + 4) .face {
+  outline: 2rem solid var(--gold);
+}
+.teamPeople > span:nth-child(-n + 3) .face {
+  outline: 2rem solid #88dfff;
+}

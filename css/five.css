@@ -1,0 +1,393 @@
+/* Profile collection */
+.frameArt {
+  position: absolute;
+  overflow: visible;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+  pointer-events: none;
+  filter: drop-shadow(0 1rem 2rem #02091ba8);
+}
+.profile > .frameArt {
+  width: 64rem;
+  height: 64rem;
+  left: -2rem;
+  top: -2rem;
+}
+.miniProfile > .frameArt {
+  width: 49rem;
+  height: 49rem;
+}
+.editPortrait {
+  z-index: 1;
+}
+.panel.portraitPicker {
+  width: 976rem;
+  padding: 24rem 34rem 30rem;
+}
+.portraitPicker .ornate {
+  margin-bottom: 14rem;
+}
+.portraitLayout {
+  grid-template-columns: 314rem minmax(0, 1fr);
+  gap: 25rem;
+}
+.portraitPreview {
+  text-align: center;
+}
+.portraitPreview small {
+  display: block;
+  max-width: 288rem;
+  min-height: 49rem;
+  padding: 0 8rem;
+}
+.portraitRing {
+  margin: 38rem auto 28rem;
+}
+.portraitRing > svg.frameArt {
+  top: -3%;
+  left: -3%;
+  width: 106%;
+  height: 106%;
+}
+.profileTabs {
+  display: flex;
+  background: #041329;
+  border-radius: 9rem;
+  border: 1rem solid #567392;
+  padding: 3rem;
+}
+.profileTabs button {
+  flex: 1;
+  min-height: 37rem;
+  color: #c7dcf4;
+  border-radius: 6rem;
+  font-weight: bold;
+}
+.profileTabs button[aria-pressed='true'] {
+  background: linear-gradient(#36577a, #203956);
+  box-shadow: inset 0 0 0 1rem #ffe3a797;
+  color: var(--gold);
+}
+.portraitCount {
+  font-size: 18rem;
+  margin: 10rem 6rem 5rem;
+  padding-bottom: 4rem;
+  border: 0;
+}
+.portraitGrid {
+  height: 367rem;
+  overflow-y: auto;
+  padding: 5rem 9rem 5rem 5rem;
+  gap: 9rem 10rem;
+  grid-auto-rows: 112rem;
+  align-content: start;
+}
+.portraitOption {
+  gap: 3rem;
+  padding: 8rem 2rem 4rem;
+  font-size: 16rem;
+}
+.portraitOption .frameFace,
+.portraitOption .face {
+  position: relative;
+  display: block;
+  width: 72rem;
+  height: 72rem;
+}
+.frameFace .frameArt {
+  width: 110%;
+  height: 110%;
+  inset: -5%;
+}
+.portraitOption .inUse {
+  top: 58rem;
+  font-size: 12rem;
+}
+.portraitOption .frameLock {
+  position: absolute;
+  top: 7rem;
+  right: 8rem;
+  color: #fff1c5;
+  background: #0a162e;
+  border-radius: 50%;
+  padding: 2rem 5rem;
+}
+.portraitOption.unearned .face {
+  filter: grayscale(1) brightness(0.62);
+}
+.portraitOption.unearned b {
+  color: #c8d7ed;
+}
+.frameAward {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9rem;
+  color: #ffe3a5;
+  margin: 9rem auto;
+  font-size: 18rem;
+  font-weight: bold;
+}
+.portraitGrid,
+.library {
+  scrollbar-width: thin;
+  scrollbar-color: #7798b9 #0b1d33;
+  overscroll-behavior: contain;
+}
+/* Larger roster, team and stage panels */
+.split {
+  grid-template-rows: minmax(0, 1fr);
+}
+.library {
+  min-height: 0;
+  overflow-y: auto;
+  grid-template-rows: none;
+  grid-auto-rows: clamp(128rem, calc((var(--gh) - 315rem) / 3), 162rem);
+  gap: 12rem 10rem;
+  padding: 7rem 10rem 7rem 6rem;
+}
+.library .mini {
+  min-width: 0;
+}
+.library .card.mini .cardfoot b {
+  font-size: 15rem;
+}
+.library .card.mini .cardfoot {
+  padding-inline: 5rem;
+}
+.lineup {
+  gap: 9rem;
+}
+.lineup > div {
+  min-width: 0;
+  padding: 8rem 4rem 10rem;
+}
+.lineup > div:nth-child(4) {
+  --phase: -2.1s;
+  --tempo: 3.3s;
+}
+.lineup > div:nth-child(5) {
+  --phase: -1.1s;
+  --tempo: 3.5s;
+}
+.fighter b {
+  font-size: 18rem;
+  gap: 4rem;
+}
+.fighter small {
+  font-size: 14rem;
+}
+.fighter .art {
+  height: min(218rem, calc(var(--gh) - 575rem));
+  margin-top: auto;
+}
+.squad .row {
+  gap: 8rem;
+}
+.squad .short {
+  width: 109rem;
+  height: 138rem;
+}
+.squad .card.short .cardfoot {
+  padding-inline: 5rem;
+}
+.squad .card.short .cardfoot b {
+  font-size: 15rem;
+}
+.compact .squad .short {
+  width: 105rem;
+  height: 117rem;
+}
+.foerow .row {
+  gap: 5rem;
+}
+.foerow .mobicon {
+  width: 34rem;
+  height: 36rem;
+}
+.foerow .mobicon .element {
+  width: 15rem !important;
+  height: 15rem !important;
+}
+.panel.wide.stageInfo {
+  width: 1020rem;
+}
+.bestiary {
+  gap: 9rem;
+  margin: 12rem 0;
+}
+.bestiary .art {
+  height: 97rem;
+}
+.teamPeople {
+  gap: 7rem;
+}
+.teamPeople > span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5rem 2rem;
+}
+.teamPeople .face {
+  height: 54rem;
+  width: 54rem;
+  border-radius: 50%;
+}
+.teamPeople b,
+.teamPeople small {
+  align-self: center;
+}
+.planDetails .gold {
+  white-space: normal;
+  font-size: 18rem;
+}
+.runTeam > div {
+  gap: 5rem;
+  font-size: 15rem;
+}
+.runTeam .face {
+  width: 36rem;
+  height: 45rem;
+}
+.runTeam .runPower {
+  padding-left: 10rem;
+}
+.runTeam {
+  gap: 6rem;
+}
+/* Shared fieldPoint layout, ten initiative portraits */
+.fighthead .queue {
+  gap: 4rem;
+}
+.queue .orderface {
+  width: 41rem;
+  height: 41rem;
+}
+.queue .orderface:first-child {
+  width: 52rem;
+  height: 52rem;
+}
+.queue > svg {
+  width: 12rem !important;
+}
+#board {
+  --ht: clamp(101rem, calc((var(--gh) - 320rem) * 0.275), 175rem);
+}
+#board .unit {
+  width: 180rem;
+}
+#board .monster {
+  --height: calc(var(--ht) * 0.88);
+}
+#board .monster.big {
+  --height: calc(var(--ht) * 1.16);
+}
+.big .sprite {
+  width: 120%;
+  margin-left: -10%;
+}
+.nameplate {
+  padding: 3rem 7rem 5rem;
+  top: 5rem;
+}
+.compact .nameplate {
+  top: 4rem;
+}
+.nameplate b {
+  font-size: 15rem;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.nameplate .row {
+  gap: 4rem;
+}
+.nameplate small {
+  font-size: 12rem;
+}
+.nameplate .meter {
+  margin-top: 3rem;
+  height: 6rem;
+}
+.nameplate .meter.energy {
+  height: 4rem;
+}
+.statuses i,
+.warning {
+  font-size: 12rem;
+  padding: 1rem 4rem;
+}
+.above {
+  width: 198rem;
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+.statuses {
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+.cursor {
+  height: 14rem;
+  width: 25rem;
+}
+.turnhint {
+  font-size: 18rem;
+  top: 91rem;
+  padding: 5rem 60rem;
+}
+.compact .turnhint {
+  top: 89rem;
+}
+#board .targetBtn {
+  height: calc(var(--height) + 56rem);
+}
+
+.frameGrid .portraitOption b {
+  font-size: 14.5rem;
+}
+
+.panel.giveBox {
+  width: 1070rem;
+}
+.receivers {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  max-height: calc(var(--gh) - 254rem);
+  overflow: auto;
+  padding: 4rem 8rem;
+  gap: 9rem;
+}
+.frameFace .frameArt {
+  filter: drop-shadow(0 0 3rem var(--glow));
+}
+.portraitRing .frameArt {
+  filter: drop-shadow(0 0 7rem var(--glow));
+}
+.portraitPreview small {
+  line-height: 1.4;
+  font-size: 16rem;
+}
+.frameGrid .portraitOption {
+  padding-top: 12rem;
+}
+.portraitOption .inUse {
+  top: 59rem;
+}
+.portraitGrid:not(.frameGrid) .frameFace .frameArt {
+  width: 104%;
+  height: 104%;
+  inset: -2%;
+}
+.portraitGrid:not(.frameGrid) .portraitOption {
+  padding-top: 11rem;
+}
+.portraitGrid .portraitOption b {
+  line-height: 1.25;
+}
+.frameGrid .portraitOption .frameFace,
+.frameGrid .portraitOption .face {
+  width: 68rem;
+  height: 68rem;
+}
+.frameGrid .portraitOption b {
+  margin-top: 4rem;
+}

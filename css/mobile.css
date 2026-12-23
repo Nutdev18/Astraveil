@@ -1,0 +1,290 @@
+#safeArea {
+  position: fixed;
+  visibility: hidden;
+  pointer-events: none;
+  padding: env(safe-area-inset-top, 0px) env(safe-area-inset-right, 0px) env(safe-area-inset-bottom, 0px) env(safe-area-inset-left, 0px);
+}
+html, body { width: 100%; height: 100%; overflow: hidden; }
+.mobile body { font-size: var(--read); -webkit-text-size-adjust: 100%; }
+.mobile button { touch-action: manipulation; }
+.mobile button:not(.targetBtn):not(.pin) {
+  min-height: var(--tap);
+}
+.mobile .circle, .mobile .tiny, .mobile .panel .exit {
+  min-width: var(--tap);
+  width: var(--tap);
+  height: var(--tap);
+}
+.mobile button, .mobile select, .mobile input { font-size: var(--read); }
+.mobile header { height: 98rem; padding-inline: 20rem; }
+.mobile header .logo, .mobile header .rankbar { display: none; }
+.mobile .profile b { max-width: 290rem; font-size: var(--read); }
+.mobile .profile small { font-size: 23rem; }
+.mobile .resources { gap: 8rem; }
+.mobile .resources .resource { min-width: 160rem; height: 60rem; }
+.mobile .resources .money { font-size: 26rem; }
+.mobile nav { height: 92rem; padding-inline: 8rem; gap: 2rem; }
+.mobile nav .tab { flex: 1; min-width: 0; width: auto; flex-direction: column; gap: 0; font-size: 23rem; }
+.mobile nav .tab .ico { width: 30rem; height: 30rem; }
+.mobile .page {
+  inset: 100rem 0 96rem;
+  padding: 10rem 24rem 22rem;
+  overflow-y: auto;
+  justify-content: flex-start;
+  overscroll-behavior: contain;
+}
+.mobile .page > * { flex-shrink: 0; }
+.mobile .ribbon { height: auto; min-height: 90rem; flex-wrap: wrap; gap: 10rem 20rem; padding-bottom: 10rem; }
+.mobile .ribbon h2 { font-size: 32rem; }
+.mobile .ribbon .row { flex-wrap: wrap; gap: 9rem; }
+.mobile .ribbon > span { font-size: var(--read); }
+.mobile .ribbon .farmLinks, .mobile .formationLinks { margin-left: 0; }
+.mobile .split { height: auto; min-height: 650rem; grid-template-columns: 1fr 440rem; gap: 18rem; }
+.mobile .attributes, .mobile .linebox { overflow: visible; }
+.mobile .skillset p, .mobile .skillset b, .mobile .skillset small { font-size: var(--read); }
+.mobile .skillset > div { padding-block: 12rem; }
+.mobile .attributes .stats { flex-wrap: wrap; }
+.mobile .library { max-height: 760rem; grid-template-columns: repeat(3, 1fr); grid-auto-rows: 180rem; overflow-y: auto; align-content: start; }
+.mobile .library .mini { min-height: 180rem; }
+.mobile .cardfoot b, .mobile .cardfoot small { font-size: 23rem; }
+.mobile .formationBoard { min-height: 740rem; }
+.mobile .formationCell { min-height: 155rem; }
+.mobile .formationBonus { overflow: auto; }
+.mobile .formationRowLabel span, .mobile .formationCell .fighter small { font-size: 23rem; }
+.mobile .formationCell .fighter b { font-size: var(--read); }
+.mobile .formationHeading > span { font-size: 23rem; }
+.mobile .panel {
+  width: min(1200rem, 96%);
+  max-height: calc(var(--gh) - 24rem);
+  overflow-y: auto;
+  padding: 22rem 30rem 28rem;
+  overscroll-behavior: contain;
+  scroll-padding: 100rem 20rem;
+}
+.mobile .panel .exit { position: sticky; top: 0; float: right; margin-left: 10rem; z-index: 5; background: #102844; }
+.mobile .panel .ornate { min-height: var(--tap); }
+.mobile .panel p, .mobile .panel small { font-size: var(--read); }
+.mobile .panel .actions { flex-wrap: wrap; gap: 14rem; }
+.mobile .panel .actions button { flex: 1 1 260rem; }
+.mobile .panel input, .mobile .panel select { min-height: var(--tap); font-size: max(16px, var(--read)); }
+.mobile .itemActions { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.mobile .itemActions button { height: auto; white-space: normal; padding: 10rem; font-size: var(--read); }
+.mobile .forgeAuto > span, .mobile .forgeAuto > span:first-child { font-size: var(--read); }
+.mobile .forgeStats { flex-wrap: wrap; gap: 14rem; }
+.mobile .forgeStats span { flex: 1 1 250rem; font-size: var(--read); }
+.mobile .forgeStats b, .mobile .forgeStats small { font-size: var(--read); }
+.mobile .forgeScene { height: 175rem; }
+.mobile .forgeDial { width: 168rem; height: 168rem; }
+.mobile .forgeRelic { width: 106rem; height: 106rem; top: 27rem; }
+.mobile .forgeLevel { font-size: 32rem; }
+.mobile .forgeTargetHint, .mobile .forgeTargetOption > span, .mobile .forgeSummaryGrid > div > span { font-size: var(--read); }
+.mobile .forgeStatus { height: auto; min-height: var(--tap); flex-wrap: wrap; }
+.mobile .vaultBody, .mobile .farmLayout { height: auto; min-height: 750rem; }
+.mobile .vaultLayout { grid-template-columns: 1fr 560rem; }
+.mobile .gearGrid { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 170rem; }
+.mobile .bagList { min-height: 700rem; }
+.mobile .itemDetail { overflow: visible; }
+.mobile .filterRow { grid-template-columns: repeat(3,1fr); }
+.mobile .filterRow select { min-height: var(--tap); }
+.mobile .bagCounts, .mobile .bagActions { flex-wrap: wrap; }
+.mobile .farmLayout { grid-template-columns: 300rem 1fr; }
+.mobile .farmScene { min-height: 520rem; }
+.mobile .farmTarget { grid-column: 1/-1; min-height: 540rem; }
+.mobile .farmRoutes button { min-height: 95rem; }
+.mobile .farmTarget .chooseSet { min-height: 95rem; }
+.mobile .farmRoutes small, .mobile .chooseSet small, .mobile .chooseSet span { font-size: var(--read); }
+.mobile .currencyStage, .mobile .raidStage { height: 570rem; }
+.mobile .currencyTier { height: auto; padding: 12rem 3rem; }
+.mobile .currencyTier small, .mobile .currencyIntro p, .mobile .currencyMonsters b { font-size: var(--read); }
+.mobile .currencyIntro { gap: 12rem; width: 47%; }
+.mobile .currencyActions { flex-wrap: wrap; }
+.mobile .currencyActions button { min-width: 300rem; }
+.mobile .raidInfo p { font-size: var(--read); }
+.mobile .raidActions { flex-wrap: wrap; }
+.mobile .world > .chapter { top: 122rem; }
+.mobile .chapter h1 { font-size: 35rem; }
+.mobile .chprogress button { min-height: var(--tap); }
+.mobile .difficulty { top: 108rem; left: auto; right: 20rem; transform: none; }
+.mobile .difficulty button { min-width: 170rem; font-size: var(--read); }
+.mobile .hardUnlockHint { font-size: 22rem; left: auto; right: 0; transform: none; }
+.mobile .squad { left: 22rem; bottom: 106rem; }
+.mobile .squad > .row { display: none; }
+.mobile .squadhead { flex-wrap: wrap; max-width: 500rem; min-height: var(--tap); font-size: var(--read); }
+.mobile .squadhead span { font-size: 24rem; }
+.mobile .preview { bottom: 106rem; right: 22rem; width: 520rem; padding: 12rem 18rem; }
+.mobile .preview .foerow { display: none; }
+.mobile .preview .pvhead, .mobile .preview .pvhead b { font-size: var(--read); }
+.mobile .preview .loot { font-size: var(--read); flex-wrap: wrap; }
+.mobile .pin { min-width: 110rem; }
+.mobile .pin .pinname { font-size: 23rem; }
+.mobile .fighthead { height: 94rem; padding: 0 16rem; }
+.mobile .fighthead .queue { display: none; }
+.mobile .fighthead b { font-size: var(--read); }
+.mobile .fighthead small { font-size: 21rem; }
+.mobile .fighthead .controls { gap: 12rem; }
+.mobile .fighthead .controls button { font-size: var(--read); padding-inline: 10rem; }
+.mobile .fighthead .fieldResonance { display: none; }
+.mobile .turnhint { top: 100rem; font-size: 24rem; max-width: 95%; white-space: normal; }
+.mobile .turnhint:not(.hardHint) { width: max-content; top: 96rem; padding: 2rem 26rem; }
+/* Keep the two most relevant markers beside each enemy. The log lists every effect. */
+.mobile #board .monster:not(.eclipseFoe) .above:has(.ember, .ice) {
+  bottom: auto;
+  top: 0;
+  margin: 0;
+  gap: 1rem;
+}
+.mobile #board .monster .statuses:has(.ember, .ice) i { font-size: 19rem; padding: 1rem 4rem; }
+.mobile #board .monster:not(.eclipseFoe) .statuses:has(.ember, .ice) i:nth-child(n+3),
+.mobile #board .monster .above:has(.ember, .ice) .cursor { display: none; }
+.mobile #board .monster.aim:has(.ember, .ice) .nameplate { outline: 3rem solid #ff906b; }
+.mobile .statusReport { font-size: var(--read); }
+.mobile #board .unit:not(.monster) .above:has(.seed,.ward,.nature,.regen,.lionWard,.moonTag,.tempoTag) {
+  bottom: auto;
+  top: 0;
+}
+.mobile #board .unit:not(.monster) .statuses:has(.seed,.ward,.nature,.regen,.lionWard,.moonTag,.tempoTag) i {
+  font-size: 19rem;
+}
+.mobile #board .unit:not(.monster) .statuses:has(.seed,.ward,.nature,.regen,.lionWard,.moonTag,.tempoTag) i:nth-child(n+3) { display:none; }
+.mobile .duelbar, .mobile .solarKit.duelbar { height: 187rem; padding: 8rem 14rem; gap: 14rem; }
+.mobile .activebio, .mobile .solarKit .activebio { min-width: 180rem; width: 180rem; }
+.mobile .activebio > .face { display: none; }
+.mobile .activebio h3 { font-size: var(--read); }
+.mobile .activebio span, .mobile .solarKit .activebio span { font-size: 22rem; }
+.mobile .skillrow, .mobile .solarKit .skillrow {
+  display: flex; gap: 12rem; min-width: 0; overflow-x: auto; padding: 4rem 4rem 12rem;
+  scroll-snap-type: x proximity;
+}
+.mobile .skill { flex: 1 0 230rem; min-height: 150rem; padding: 10rem; scroll-snap-align: start; }
+.mobile .skillorb { display: none; }
+.mobile .skilldesc small { font-size: 22rem; }
+.mobile .skilldesc b { font-size: var(--read); }
+.mobile .skill .skilldesc > span { font-size: 22rem; }
+.mobile .skilldesc { gap: 6rem; }
+.mobile .nameplate { padding: 4rem 7rem; }
+.mobile .nameplate b { font-size: 22rem; max-width: 150rem; overflow: hidden; text-overflow: ellipsis; }
+.mobile .nameplate small { font-size: 20rem; }
+.mobile .fieldRank { display: none; }
+.mobile .unit { width: 210rem; }
+.mobile .monster .nameplate { width: 225rem; }
+.mobile .warning { font-size: 22rem; }
+.mobile .panel table { font-size: var(--read); }
+.mobile .panel.forgePanel { overflow-y: auto; }
+.mobile nav .tab { font-size: var(--read); }
+.mobile .page small, .mobile .stats, .mobile .stats b,
+.mobile .gearTile b, .mobile .gearTile small, .mobile .itemDetail p,
+.mobile .itemDetail b, .mobile .itemDetail small,
+.mobile .itemDetail .subStats, .mobile .itemDetail .setInfo,
+.mobile .library .card.mini .cardfoot b { font-size: var(--read); }
+.mobile .gearTile { min-height: 170rem; }
+.mobile .gearTile .itemArt { width: 90rem; height: 90rem; flex-shrink: 0; }
+.mobile .gearTile { overflow: visible; }
+.mobile .gearGrid { flex: none; }
+.mobile .vaultBody { min-height: 1100rem; }
+.mobile .itemDetail { min-height: 700rem; }
+.mobile .squadhead { max-width: 490rem; gap: 8rem; }
+.mobile .squadhead .tiny::after { content: 'จัดทีม'; font-size: var(--read); }
+.mobile .squadhead .tiny { width: auto; padding-inline: 10rem; }
+.mobile .squadhead > span { font-size: var(--read); }
+.mobile #board { inset: 164rem 0 250rem; --ht: 125rem; }
+.mobile .nameplate b { font-size: 23rem; }
+.mobile .nameplate small { font-size: 21rem; }
+.mobile .fighthead > .row:first-child { min-width: 0; }
+.mobile .fighthead > .row:first-child > div { max-width: 550rem; }
+.mobile .fighthead b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.mobile .preview .pvhead .tiny { flex-shrink: 0; }
+.mobile .portraitGrid { grid-auto-rows: 180rem; height: 500rem; }
+.mobile .portraitOption { font-size: var(--read); }
+.mobile .portraitOption .face, .mobile .portraitOption .frameFace { width: 100rem; height: 100rem; }
+.mobile .vaultLayout { grid-template-columns: 1fr; }
+.mobile .itemDetail { margin-top: 16rem; }
+.mobile .skilldesc small, .mobile .skill .skilldesc > span { font-size: var(--read); }
+.mobile .skill { flex-basis: 265rem; min-height: 158rem; }
+.mobile .sunRank .attributes .sunSkills :is(b, p, small, em),
+.mobile .sunRank .sunGains, .mobile .sunRank .sunGoal, .mobile .sunRank .sunDone,
+.mobile .sunRank .sunLinks button, .mobile .heroes .demoactions:has(.sunButton) button {
+  font-size: var(--read);
+}
+.mobile .sunRank .sunSkills { flex: none; }
+.mobile .sunRank .sunSkills > div { padding-block: 9rem; }
+.mobile .sunRank .sunSkills .sunSpecial em { float: none; display: block; }
+.mobile .sunRank .sunGains { text-align: center; }
+.mobile .sunRank .sunGoal { flex-wrap: wrap; }
+.mobile .sunRank .sunLinks button { white-space: normal; }
+.mobile .solarKit .skill { flex-basis: max(325rem, 188px); }
+.mobile .solarKit .skilldesc { gap: 2rem; }
+.mobile .solarKit .skilldesc > span { line-height: 1.17; }
+.mobile .skillrow { scrollbar-width: thin; scrollbar-color: #dfbd7e #102641; }
+
+.mobile .stormMap .stormBrief {top:calc(119rem + var(--tap));right:24rem;width:420rem;padding:8rem 16rem}
+.mobile .stormBrief b,.mobile .stormBrief p {font-size:21rem}
+.mobile .stormBrief .textbtn {display:none}
+.mobile .stormMap .chapter {top:105rem;left:30rem}
+.mobile .stormMap .hardChoices button {padding:2rem 8rem;min-height:var(--tap)}
+.mobile .stormMap .squadhead {max-width:630rem}
+.mobile .windHint {left:auto;right:8rem;transform:none;top:96rem;padding:0 16rem;width:51%;border-radius:12rem;background:#08172ded;z-index:120}
+.mobile .windHint .windActor {display:none}
+.mobile .windHint button {font-size:22rem;min-height:53rem}
+.mobile .windHint .stormAlert {padding:2rem 6rem}
+.mobile .windHint .anchor {width:28rem}
+.mobile .windHint ~ .duelbar .windGuard {order:-1;flex-basis:276rem}
+.mobile .windHint ~ .duelbar .windGuard .skilldesc b {font-size:23rem}
+.mobile .windHint + #board .airaFoe .nameplate .row b {font-size:21rem}
+.mobile .windHint + #board .airaFoe .nameplate .row small {font-size:20rem}
+.mobile .windHint + #board .airaFoe .eclipseLevel {font-size:18rem}
+
+.mobile .stormMap .stormBrief {top:calc(126rem + var(--tap))}
+.mobile .windHint button:not(.targetBtn):not(.pin) {min-height:54rem}
+@media(max-height:365px) {
+  .mobile .stormMap .stormBrief {padding-block:4rem}
+  .mobile .stormMap .stormBrief p:last-of-type {display:none}
+  .mobile .stormMap .squadhead span {display:none}
+  .mobile .stormMap .squadhead {max-width:720rem}
+}
+
+.mobile .stormMap .hardChoices {gap:4rem;margin-top:4rem}
+.mobile .stormMap .hardChoices button {min-height:68rem}
+.mobile .stormMap .hardChoices button>span {display:flex;flex-direction:row}
+.mobile .stormMap .hardChoices small {font-size:17rem}
+.mobile .stormMap .squadhead {max-width:750rem;flex-wrap:nowrap}
+.mobile .turnhint.twinHint {left:auto;right:6rem;top:97rem;transform:none;width:52%;padding:0;background:#091632ed;border-radius:12rem;z-index:110}
+.mobile .twinHint button:not(.targetBtn):not(.pin),.mobile .threadRole {min-height:54rem;font-size:22rem;gap:10rem}
+.mobile #board .foxTwin {--height:calc((var(--gh) - 414rem)*.33)}
+.mobile #board .foxGuard {--height:calc((var(--gh) - 414rem)*.25)}
+.mobile #board .foxTwin .nameplate .row small {font-size:17rem}
+.mobile #board .foxTwin .nameplate .row b,.mobile #board .foxGuard .nameplate .row b {font-size:20rem}
+.mobile #board .foxGuard .nameplate .row small {font-size:16rem}
+.mobile #board .foxRole,.mobile #board .foxCast,.mobile #board .foxGuard .warning {font-size:19rem}
+.mobile #board .foxGuard .nameplate {width:292rem;left:-41rem}
+.mobile #board :is(.foxTwin,.foxGuard) .statuses i:nth-child(n+3) {display:none}
+.mobile #board :is(.foxTwin,.foxGuard) .statuses i {font-size:18rem}
+
+.mobile .judgeHint {left:auto;right:6rem;transform:none;top:97rem;width:52%;padding:0;background:#0c162fe8;border-radius:10rem;z-index:121}
+.mobile .judgeHint button:not(.targetBtn):not(.pin) {min-height:54rem;font-size:22rem}
+.mobile .judgeHint .judgeActor {display:none}
+.mobile .judgeHint .blade {width:26rem;height:26rem}
+.mobile .judgeHint .stormAlert {padding:2rem 5rem}
+.mobile #board .judgeFoe {--height:calc((var(--gh) - 414rem)*.66)}
+.mobile #board .judgeFoe .nameplate {width:96%;left:2%}
+.mobile #board .judgeFoe .above {top:0;bottom:auto}
+.mobile #board .judgeFoe .statuses i,.mobile #board .judgeFoe .warning {font-size:18rem}
+.mobile #board .judgeFoe .nameplate .row small {font-size:20rem}
+.mobile #board .judgeFoe .nameplate .row b {font-size:21rem}
+.mobile .sealTile {font-size:24rem;padding:5rem 3rem 9rem;top:48%;width:212rem}
+.mobile .sealTile small {font-size:20rem}
+.mobile .sealTile .art {height:78rem}
+.mobile .judgeHint ~ .duelbar .skilldesc b {line-height:1.1}
+
+.mobile .judgeHint + #board .judgeFoe .warning {display:none}
+.mobile .judgeHint + #board .judgeFoe .above {top:-22rem}
+.mobile .judgeHint + #board .judgeFoe .nameplate .row b {font-size:22rem}
+.mobile .judgeHint + #board .judgeFoe .nameplate .row small {font-size:20rem}
+.mobile .judgeHint + #board .judgeFoe .eclipseLevel {font-size:18rem}
+.mobile .judgeHint + #board .judgeFoe .statuses i:nth-child(n+4) {display:none}
+
+html.mobile .stormMap .hardChoices {width:438rem;gap:4rem}
+html.mobile .stormMap .hardChoices button:not(.pin) {min-height:55rem;height:55rem}
+.mobile #board .shadowGlass {width:175rem;min-height:222rem;font-size:22rem;top:40%}
+.mobile #board .shadowGlass .art {width:66rem;height:66rem}
+.mobile #board .shadowGlass small {font-size:20rem}
+.mobile .turnhint.mirrorHint {padding:0}

@@ -1,0 +1,445 @@
+.difficulty {
+  position: absolute;
+  top: 107rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  display: flex;
+  gap: 4rem;
+  background: #071329ef;
+  padding: 5rem;
+  border: 1rem solid #eed190b3;
+  border-radius: 30rem;
+  box-shadow: 0 4rem 14rem #0103156b;
+}
+.difficulty button {
+  border-radius: 26rem;
+  min-width: 125rem;
+  min-height: 36rem;
+  color: #cfdeee;
+  font-weight: bold;
+  font-size: 18rem;
+}
+.difficulty button + button {
+  color: #ffa98b;
+  letter-spacing: 1rem;
+}
+.difficulty small {
+  margin-left: 6rem;
+  font-size: 14rem;
+  letter-spacing: 0;
+}
+.hardUnlockHint {
+  position: absolute;
+  top: calc(100% + 6rem);
+  left: 50%;
+  transform: translateX(-50%);
+  white-space: nowrap;
+  padding: 5rem 12rem;
+  background: #071329ed;
+  border: 1rem solid #d9ba7977;
+  border-radius: 8rem;
+  color: #ffe2aa;
+  font-size: 14rem;
+}
+.difficulty [aria-pressed='true'] {
+  background: linear-gradient(#fff1bb, #f4b550);
+  color: #392308;
+  box-shadow: inset 0 0 0 1rem #fff3c1;
+}
+.difficulty.stormOn {
+  border-color: #ffae7a;
+}
+.difficulty.stormOn button[aria-pressed='true'] {
+  background: linear-gradient(#e75732, #962133);
+  color: #fff4da;
+  box-shadow: inset 0 0 0 1rem #ffad6e;
+}
+#land.stormSky {
+  filter: hue-rotate(127deg) saturate(0.86) brightness(0.78);
+}
+.stormMap {
+  background:
+    linear-gradient(90deg, #0a1026dc, transparent 44%, #250d22a3),
+    linear-gradient(0deg, #0c0c28bb, transparent 63%, #2b112690);
+}
+.stormMap .chapterlabel {
+  color: #ffc097;
+}
+.stormScore {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 12rem;
+  padding: 6rem 16rem;
+  border-radius: 22rem;
+  border: 1rem solid #ecb17d8c;
+  background: #100f24db;
+  color: #ffdda1;
+  font-weight: bold;
+}
+.stormPortal {
+  position: absolute;
+  top: calc(50% - 62rem);
+  left: 54%;
+  transform: translate(-50%, -50%);
+  width: min(356rem, calc(var(--gh) - 438rem));
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+}
+.stormPortal:active:not(:disabled) {
+  transform: translate(-50%, -50%);
+}
+.stormPortal .art {
+  position: absolute;
+  inset: 5%;
+  filter: drop-shadow(0 7rem 8rem #160615) drop-shadow(0 0 5rem #ffda8c);
+  transition: scale 0.25s;
+}
+.stormPortal:hover .art {
+  scale: 1.04;
+}
+.stormPortal strong {
+  position: absolute;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 10rem;
+  padding: 6rem 28rem;
+  color: #ffe5ad;
+  font-size: 20rem;
+  background: linear-gradient(110deg, #4a1020, #9a2731, #411021);
+  border: 1rem solid #ffc179;
+  border-radius: 9rem;
+  box-shadow: 0 5rem 12rem #14051e91;
+}
+.stormRing,
+.stormRing:before,
+.stormRing:after {
+  position: absolute;
+  border-radius: 50%;
+  border: 2rem solid #ffc173;
+  inset: 5%;
+}
+.stormRing {
+  background: radial-gradient(circle, #2c0a24bb, #48051eab 57%, #f2572766 68%, #fff4a6);
+  box-shadow:
+    0 0 48rem #ff4a19,
+    inset 0 0 36rem #ff5833;
+}
+.stormRing:before,
+.stormRing:after {
+  content: '';
+  inset: -4%;
+  border: 2rem dotted #ffdb8f;
+}
+.stormRing:after {
+  inset: -7%;
+  border: 1rem solid #ffb67a99;
+  background: repeating-conic-gradient(#ffe491 0deg 1deg, transparent 1deg 10deg);
+  mask: radial-gradient(transparent 65%, black 65%);
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:not(.noIdle) .stormRing {
+    animation: stormSpin 34s linear infinite;
+  }
+}
+@keyframes stormSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+.stormBrief {
+  position: absolute;
+  top: calc(50% - 156rem);
+  right: 44rem;
+  width: 363rem;
+  padding: 15rem 22rem;
+  border: 1rem solid #fc9f728c;
+  border-radius: 15rem;
+  background: linear-gradient(115deg, #311323f5, #180e24e8);
+  box-shadow: 0 5rem 12rem #19052380;
+}
+.stormBrief b {
+  display: flex;
+  align-items: center;
+  gap: 8rem;
+  font-size: 21rem;
+  color: #ffcd92;
+}
+.stormBrief p {
+  margin: 4rem 0;
+  color: #f7e4dc;
+  font-size: 17rem;
+}
+.stormBrief button.textbtn {
+  color: #ffc880;
+  font-size: 17rem;
+  min-height: 24rem;
+}
+.stormMap .preview {
+  border-color: #fea777;
+}
+.stormMap .pvhead {
+  gap: 8rem;
+  font-size: 21rem;
+}
+.stormMap .pvhead > span {
+  font-size: 18rem;
+  color: #ffac81;
+  padding-right: 8rem;
+}
+.stormMap .play {
+  background: linear-gradient(#ff9661, #ca3527);
+  color: white;
+  border-color: #ffb681;
+  text-shadow: 0 1rem 2rem #491429;
+}
+.stormArmor,
+.stormArmor b {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4rem;
+  color: #ffe199;
+  font-size: 13rem;
+}
+.nameplate .stormArmor b {
+  color: #ffdf88;
+  font-size: 13rem;
+}
+.meter.stormBar {
+  height: 4rem;
+}
+.stormBar i {
+  background: linear-gradient(90deg, #ff8219, #ffdc79);
+}
+.turnhint.hardHint {
+  white-space: nowrap;
+  width: max-content;
+  font-size: 16rem;
+}
+.stormAlert {
+  color: #fff3dc;
+  background: #aa2834;
+  padding: 3rem 10rem;
+  border-radius: 5rem;
+}
+.panel .stormTips {
+  font-size: 17rem;
+  color: #ffdc9b;
+}
+.compact .stormBrief {
+  top: 168rem;
+  padding-block: 10rem;
+}
+.compact .difficulty {
+  top: 99rem;
+}
+
+#land.stormField:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(#3a0525a3, #440d231c 60%, #24051d70);
+}
+.hardHint + #board .monster .nameplate .row b {
+  font-size: 13rem;
+}
+.hardHint + #board .monster .nameplate .row small {
+  font-size: 11.5rem;
+}
+.stormMap .chapter h1 {
+  color: #fff4dc;
+}
+
+/* HARD 1-2 */
+.hardChoices {display:grid;gap:9rem;margin-top:14rem;width:330rem}
+.hardChoices button {
+  display:flex;align-items:center;gap:12rem;text-align:left;padding:6rem 14rem 6rem 8rem;
+  border:1rem solid #caa37688;border-radius:13rem;background:linear-gradient(110deg,#122643f7,#0a1328e8);
+  color:#fff1d6;font-size:19rem;min-height:70rem;box-shadow:0 5rem 14rem #03091e52
+}
+.hardChoices button[aria-pressed=true] {background:linear-gradient(115deg,#863028,#401126ed);border-color:#ffcd72;box-shadow:0 0 0 2rem #ffc27955}
+.hardChoices button[aria-disabled=true] {color:#bbc7dc}
+.hardChoices button[aria-disabled=true] .art {filter:grayscale(.9);opacity:.7}
+.hardChoices .art {height:56rem;width:62rem}
+.hardChoices span {flex:1}
+.hardChoices small {display:flex;align-items:center;font-size:15rem;color:#ffe1a5;gap:3rem}
+.stormBrief .anchor,.windHint .anchor {display:inline-block;width:30rem;height:30rem;vertical-align:middle}
+.windPortal .stormRing {background:radial-gradient(circle,#0a2536a6,#073849b8 55%,#2bcccdbb 68%,#ffefb8);box-shadow:0 0 38rem #68ecfe,inset 0 0 32rem #70dff5}
+.windPortal .art {inset:0 -5%;filter:drop-shadow(0 8rem 7rem #04233e) drop-shadow(0 0 6rem #b8fff8)}
+.windPortal strong {background:linear-gradient(100deg,#092339,#125563,#082237)}
+.stageInfo .bestiary:has(>div:only-child) {display:flex;justify-content:center}
+.stageInfo .bestiary>div:only-child {width:290rem}
+#board .airaFoe .ground {border-color:#b1ffff;background:radial-gradient(ellipse,#00132cd4,#13a1b699 56%,#98ffeecc);box-shadow:0 0 22rem #75f7ff}
+#board .airaFoe .sprite {filter:drop-shadow(0 8rem 7rem #071630ad) drop-shadow(0 0 7rem #5ee6ff99)}
+#board .airaFoe .nameplate {background:linear-gradient(100deg,#082432fa,#0b1d37fa);border-color:#94ede3}
+.airaFoe .eclipseLevel {color:#73ebe3}
+#board .airaFoe .nameplate .row b {font-size:19rem;max-width:none}
+#board .airaFoe .nameplate .row small {font-size:17rem}
+.windHint {padding:2rem 58rem}
+.windHint button {min-height:37rem;color:#ffedbc;font-size:18rem;font-weight:bold}
+.windSafe {color:#85ffe0}
+.windMarked .ground,.windHeld .ground {border:2rem solid #ffce87;box-shadow:0 0 15rem #ff552a;background:#d33e2673}
+.windHeld .ground {background:#24867988;box-shadow:0 0 18rem #34ffe477;border:3rem dashed #ffe895}
+.windPin {position:absolute;z-index:5;left:50%;bottom:0;transform:translateX(-50%);display:flex;align-items:center;gap:5rem;
+  padding:1rem 10rem 1rem 4rem;border-radius:22rem;background:#862415f5;border:1rem solid #ffce87;
+  color:white;font-weight:bold;font-size:15rem;white-space:nowrap;pointer-events:none}
+.windPin .anchor {width:26rem;height:26rem}
+.windHeld .windPin {background:#065857;color:#fff0b7}
+#board .windMarked .nameplate {outline:2rem solid #ff9959}
+#board .windHeld .nameplate {outline:2rem solid #8effee}
+.duelbar .skill.windGuard {border-color:#ffcf6f;background:linear-gradient(120deg,#89532c,#4d2530);box-shadow:inset 0 0 0 2rem #ffca63,0 0 14rem #ff922266}
+@media(prefers-reduced-motion:no-preference){
+  html:not(.noIdle) .windMarked .ground {animation:windPulse 1.2s ease-in-out infinite alternate}
+}
+@keyframes windPulse {to{box-shadow:0 0 28rem #ffc354;scale:1.12}}
+.compact .hardChoices {margin-top:4rem;gap:5rem}
+.compact .hardChoices button {min-height:60rem;padding-block:2rem}
+.mobile .windPin {font-size:21rem}
+.mobile .windHint button,.mobile .hardChoices button {font-size:23rem}
+.mobile .hardChoices {width:398rem}
+.mobile .hardChoices small {font-size:19rem}
+.mobile #board .airaFoe {--height:calc((var(--gh) - 414rem)*.66)}
+.mobile #board .airaFoe .nameplate {width:96%;left:2%}
+.mobile #board .airaFoe .above {top:0;bottom:auto}
+.mobile #board .airaFoe .statuses i,.mobile #board .airaFoe .warning {font-size:19rem}
+
+.windLines {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;filter:drop-shadow(0 0 4rem #ff8627)}
+@media(prefers-reduced-motion:no-preference) {
+  html:not(.noIdle) .windLines path {animation:windArrow 1s ease-in-out infinite}
+}
+@keyframes windArrow { 0%,100%{opacity:.48} 50%{opacity:1;translate:-10px 0} }
+
+/* Shrine of the twin foxes */
+.stormBrief .thread, .twinHint .thread {height:32rem;width:32rem;display:inline-block}
+.twinPortal .stormRing {background:linear-gradient(35deg,#aa4010ab,#45163396 48%,#1e7ec891);box-shadow:0 0 42rem #54cafa,inset 0 0 42rem #dc8058}
+.twinPortal .art {filter:drop-shadow(0 7rem 6rem #110f2d96)}
+.twinPortal .tide {inset:3% -18% 23% 35%;transform:scaleX(-1)}
+.twinPortal .flame {inset:16% 37% 10% -19%}
+.twinPortal .thread {inset:60% 36% 14% 38%;filter:drop-shadow(0 0 10rem #ffbe79)}
+.twinPortal strong {background:linear-gradient(100deg,#9f3628,#341532,#104277)}
+.hardChoices .art.thread {background-size:78%}
+.compact .hardChoices button {min-height:54rem}
+.compact .hardChoices .art {height:48rem}
+.turnhint.twinHint {padding:0 44rem}
+.twinHint button,.threadRole {display:inline-flex;align-items:center;gap:12rem;font-weight:bold;color:#ffeac7;font-size:17rem;min-height:39rem}
+.threadRole {gap:6rem;color:#fff}
+.soulThread {position:absolute;inset:0;width:100%;height:100%;pointer-events:none;fill:none;stroke:#ff3246;stroke-width:3;filter:drop-shadow(0 0 4rem #ff2808)}
+.soulThread path+path {stroke-width:1.6;stroke:#ffe4b8;stroke-dasharray:18 8}
+.whiteThread {stroke:#fff;filter:drop-shadow(0 0 5rem #42deff)}
+.ritualThread {stroke:#ffdd92;stroke-width:5;filter:drop-shadow(0 0 7rem #ff8b1e)}
+#board .foxTwin {width:288rem;--height:min(225rem,calc((var(--gh) - 320rem)*.34))}
+#board .foxGuard {--height:min(225rem,calc((var(--gh) - 320rem)*.27))}
+#board .foxTwin .sprite {width:100%;margin:0;filter:drop-shadow(0 5rem 4rem #101430b3)}
+#board .foxTwin .targetBtn {left:0;width:100%;height:calc(var(--height) + 66rem)}
+#board .foxTwin .nameplate {width:100%;left:0;padding-left:57rem;overflow:visible;background:#081834f7}
+#board .foxGuard .nameplate {width:248rem;left:-32rem}
+#board :is(.foxTwin,.foxGuard).aim .nameplate {outline:2rem solid #ffbe71;box-shadow:0 0 12rem #ff4c20}
+#board :is(.foxTwin,.foxGuard).aim .nameplate:before {content:'›';position:absolute;top:50%;left:-22rem;transform:translateY(-56%);color:#ffdd88;font:bold 38rem Georgia;text-shadow:0 1rem 6rem #ac2111}
+#board :is(.foxTwin,.foxGuard) .above {bottom:auto;top:0;max-width:318rem;width:max-content}
+#board :is(.foxTwin,.foxGuard) .statuses i {font-size:14rem;padding:2rem 5rem}
+#board :is(.foxTwin,.foxGuard) .statuses i:nth-child(n+5) {display:none}
+.foxRole {position:absolute;inset:0 auto 0 0;width:50rem;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.25;font-size:14rem;font-weight:bold;border-radius:6rem 0 0 6rem;background:#932c1f;color:#fff2ce}
+.waveFox .foxRole {background:#125186}
+.foxCast {position:absolute;bottom:calc(100% + 4rem);left:50%;transform:translateX(-50%);font-size:15rem;border:1rem solid #ffb68d;background:#832533;color:#ffefca;font-weight:bold;border-radius:7rem;padding:2rem 9rem;white-space:nowrap}
+#board .foxTwin.fallen {opacity:1;filter:none}
+.foxTwin.fallen .puppet {display:none}
+.soulWisp {position:absolute;bottom:0;width:100%;display:grid;justify-items:center;gap:5rem}
+.soulWisp .art {width:74rem;height:74rem;filter:drop-shadow(0 0 14rem #ffb841)}
+.soulWisp b {font-size:17rem;background:#201329ea;border:1rem solid #ffcf9b;border-radius:20rem;color:#ffe395;padding:3rem 14rem}
+@media(prefers-reduced-motion:no-preference){
+  html:not(.noIdle) .soulThread path+path {animation:threadFlow 1.1s linear infinite}
+  html:not(.noIdle) .soulWisp .art {animation:wispFloat 1.6s ease-in-out infinite alternate}
+}
+@keyframes threadFlow {to{stroke-dashoffset:-52}}
+@keyframes wispFloat {to{transform:translateY(-9rem);filter:drop-shadow(0 0 22rem #fff7be)}}
+
+.stormMap .pvhead > span {white-space:nowrap}
+html:not(.mobile) .stormMap:has(.twinPortal) .preview {width:396rem}
+.stormMap:has(.twinPortal) .pvhead b {font-size:19rem}
+.twinHint + #board .foxTwin .nameplate .row small {font-size:15rem}
+.twinHint + #board .foxTwin .nameplate .row b {font-size:17rem}
+.twinHint + #board .foxGuard .nameplate .row small {font-size:13rem}
+.twinHint + #board .foxGuard .nameplate .row b {font-size:15rem}
+.foxTwin .nameplate .meter {height:7rem}
+.foxTwin .foxRole svg {flex-shrink:0}
+.foxTwin .foxRole {gap:2rem}
+.foxTwin .nameplate .row small {white-space:nowrap}
+
+
+/* Bridge of judgment */
+html:not(.mobile) .hardChoices {gap:6rem;margin-top:6rem}
+html:not(.mobile) .hardChoices button {min-height:57rem;padding:3rem 12rem 3rem 8rem}
+html:not(.mobile) .hardChoices .art {height:50rem}
+html.compact:not(.mobile) .stormMap .chapter {top:101rem}
+html.compact:not(.mobile) .stormMap h1 {font-size:35rem}
+html.compact:not(.mobile) .hardChoices {gap:4rem}
+html.compact:not(.mobile) .hardChoices button {min-height:51rem;padding-block:1rem}
+html.compact:not(.mobile) .hardChoices .art {height:46rem}
+.judgePortal .stormRing {background:radial-gradient(circle,#28183481,#37163db8 55%,#bd805e9c 68%,#ffedac);box-shadow:0 0 42rem #ffbe52,inset 0 0 28rem #ffd97d}
+.judgePortal .argus {inset:0 -10% 4%;filter:drop-shadow(0 6rem 5rem #210e33bb) drop-shadow(0 0 4rem #ffeea9)}
+.judgePortal strong {background:linear-gradient(100deg,#2f1331,#864130,#261432)}
+.stormBrief .blade,.judgeHint .blade {width:34rem;height:34rem;display:inline-block;vertical-align:middle}
+#board .judgeFoe .ground {border-color:#fff4bc;background:radial-gradient(ellipse,#330d32bf,#cf7847b0 55%,#fff1a4b0);box-shadow:0 0 25rem #ffc864}
+#board .judgeFoe .sprite {filter:drop-shadow(0 8rem 9rem #36102ce6) drop-shadow(0 0 8rem #fff0ab88)}
+#board .judgeFoe .nameplate {border-color:#efc370;background:linear-gradient(95deg,#32142ef7,#170f2bf7)}
+#board .judgeFoe .nameplate .row b {font-size:19rem;max-width:none}
+#board .judgeFoe .nameplate .row small {font-size:17rem}
+.judgeFoe .eclipseLevel {color:#ffdf9c}
+.turnhint.judgeHint {padding:0 50rem}
+.judgeHint button {min-height:40rem;font-size:18rem;color:#ffeebc;font-weight:bold}
+.judgeHint button>svg {margin-left:8rem}
+.scales {position:absolute;inset:0;pointer-events:none;z-index:111}
+.sealTile {
+  position:absolute;top:49%;transform:translate(-50%,-50%);isolation:isolate;
+  pointer-events:auto;display:flex;align-items:center;flex-direction:column;
+  border:2rem solid #ecb773;border-radius:16rem;color:#ffeaca;font-weight:bold;
+  width:202rem;padding:8rem 6rem 12rem;line-height:1.38;
+  box-shadow:0 6rem 14rem #18081da6,inset 0 0 0 4rem #22112877;
+  background:linear-gradient(155deg,#652734f2,#27102afc 80%);font-size:22rem
+}
+.sealTile:active:not(:disabled) {transform:translate(-50%,-49%)}
+.sealTile.blade {left:55%}
+.sealTile.lamp {left:92%;background:linear-gradient(155deg,#184672f7,#15122dfc 80%);border-color:#a3deff}
+.sealTile .art {height:min(115rem,calc((var(--gh) - 320rem)*.21));width:128rem;filter:drop-shadow(0 1rem 8rem #fff4a95c)}
+.sealTile small {font-size:16rem;color:#fff}
+.sealTile[aria-pressed=true] {border-color:#fffac9;box-shadow:0 0 0 3rem #efae49,0 0 31rem #ffc347,inset 0 0 24rem #ffc64b74}
+.sealTile[aria-pressed=true]:before {content:'✓';position:absolute;top:4rem;left:12rem;color:#ffe399}
+.sealTile:disabled {opacity:1;filter:none;pointer-events:none}
+.sealTile.closedSeal {opacity:.86;filter:grayscale(.88)}
+.sealTile.closedSeal .art {opacity:.44}
+.duelbar .skill.sealing {border-color:#ffe481;background:linear-gradient(125deg,#79442c,#452238);box-shadow:inset 0 0 0 2rem #ffcc60,0 0 14rem #ffb51b70}
+
+.judgeHint + #board .judgeFoe .nameplate .row b {font-size:19rem}
+.judgeHint + #board .judgeFoe .nameplate .row small {font-size:17rem}
+.judgeHint + #board .judgeFoe .targetBtn {width:100%;left:0}
+.duelbar .skill.sealing .skilldesc b {color:#fff1ae}
+
+/* Star mirror throne */
+html .stormMap .hardChoices {width:405rem;gap:5rem}
+html .stormMap .hardChoices button>span {display:flex;align-items:center;justify-content:space-between;gap:6rem;flex-direction:row}
+html .stormMap .hardChoices button {min-height:48rem;padding:1rem 10rem;gap:7rem}
+html .stormMap .hardChoices .art {width:46rem;height:43rem}
+html.compact:not(.mobile) .stormMap .hardChoices button {min-height:42rem}
+html.compact:not(.mobile) .stormMap .hardChoices .art {height:38rem}
+.queenPortal .stormRing {background:radial-gradient(ellipse,#210c3b,#651677cc 60%,#da91ff);box-shadow:0 0 52rem #d290ff,inset 0 0 25rem #fff1aa}
+.queenPortal .vespera {inset:0 -11% 4%;filter:drop-shadow(0 5rem 7rem #140524) drop-shadow(0 0 6rem #dea3ff)}
+.queenPortal strong {background:linear-gradient(105deg,#261031,#691970,#290f39)}
+.stormBrief .mirror,.mirrorHint .mirror {width:32rem;height:32rem;vertical-align:middle;display:inline-block}
+#board .queenFoe .ground {border-color:#f6caff;box-shadow:0 0 24rem #c378ff;background:radial-gradient(ellipse,#31095fbb,#b97cf288)}
+#board .queenFoe .sprite {filter:drop-shadow(0 6rem 8rem #160a39) drop-shadow(0 0 8rem #d874ff88)}
+#board .queenFoe .nameplate {border-color:#edb6ff;background:linear-gradient(105deg,#331949,#110d2b)}
+.queue .orderface.mirrorCloser {outline:2rem solid #f2bcff;outline-offset:1rem;box-shadow:0 7rem 0 -1rem #ffdb79,0 8rem 9rem #4c256a}
+#board .shadowGlass {position:absolute;z-index:111;top:46%;transform:translate(-50%,-50%);width:153rem;min-height:220rem;padding:8rem 3rem;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;line-height:1.23;background:radial-gradient(ellipse at 50% 32%,#783fa6f2,#190c37f7 66%);color:white;border:2rem solid #e5afff;border-radius:54rem 54rem 18rem 18rem;box-shadow:0 0 25rem #ac60ed96,inset 0 0 14rem #f8ceff70;font-size:19rem;pointer-events:auto}
+#board .shadowGlass.west {left:55%}
+#board .shadowGlass.east {left:92%}
+#board .shadowGlass.fixed {border-color:#ffdf90;box-shadow:0 0 22rem #ffbf5c6b,inset 0 0 14rem #ffd98550}
+.shadowGlass .art {width:76rem;height:76rem;margin:4rem 0}
+.shadowGlass .face {border:2rem solid #ffd884;border-radius:50%;background-size:cover}
+.shadowGlass small {color:#edd1ff;font-size:17rem;font-weight:bold}
+.shadowGlass.fixed small {color:#ffda8a}
+.shadowGlass strong {color:#ffdc90}
+.shadowGlass svg {vertical-align:middle}

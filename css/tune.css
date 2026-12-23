@@ -1,0 +1,127 @@
+#screen {
+  z-index: 0;
+}
+.animating .fighthead {
+  pointer-events: auto;
+}
+#land.ember,
+#land.night {
+  background-size: 100% 100%;
+}
+.nextstory b {
+  color: var(--gold) !important;
+}
+.card.short .cardfoot,
+.card.mini .cardfoot {
+  padding-inline: 7rem;
+}
+.card.short .cardfoot b,
+.card.mini .cardfoot b {
+  font-size: 16rem;
+}
+.card.short .cardfoot small,
+.card.mini .cardfoot small {
+  font:
+    700 12rem Arial,
+    sans-serif;
+}
+.compact .card.short .cardfoot b {
+  font-size: 15rem;
+}
+.compact .card.short .cardfoot {
+  padding-inline: 5rem;
+}
+.card.short .cardfoot > span:last-child,
+.card.mini .cardfoot > span:last-child {
+  gap: 2rem;
+}
+.squadhead {
+  padding: 4rem 10rem 4rem 14rem;
+  background: linear-gradient(90deg, #061931d6, #0b264182 60%, #081c2e55);
+  border-radius: 8rem;
+  box-shadow: 0 3rem 7rem #0001;
+}
+.compact .preview {
+  padding: 11rem 18rem 15rem;
+  bottom: 100rem;
+}
+.compact .foerow {
+  margin: 6rem 0;
+}
+.compact .loot {
+  padding: 6rem 0 9rem;
+}
+.compact .play {
+  min-height: 49rem;
+}
+.compact .short {
+  height: 123rem;
+  width: 108rem;
+}
+.compact .squad {
+  bottom: 100rem;
+}
+.compact .squadhead {
+  margin-bottom: 7rem;
+  font-size: 18rem;
+  padding-block: 2rem;
+}
+.compact .pin:nth-of-type(2) {
+  margin-top: -9rem;
+}
+.compact .mini .cardfoot {
+  padding: 2rem 6rem;
+}
+.compact .attributes {
+  padding: 10rem 18rem;
+  gap: 6rem;
+}
+.compact .stats {
+  padding: 6rem 0;
+}
+.compact .skillset > div {
+  padding: 4rem 0;
+}
+.compact .skillset p {
+  font-size: 15rem;
+}
+.compact .turnhint {
+  top: 94rem;
+}
+.compact .duelbar {
+  height: 141rem;
+}
+.compact .nameplate {
+  top: 8rem;
+}
+.compact .skill {
+  padding: 7rem 12rem;
+}
+.compact .quest {
+  padding-block: 5rem;
+}
+.skill.s2 .skilldesc > span,
+.skill.s1 .skilldesc > span {
+  font-size: 14.5rem;
+}
+.orderface .face,
+.activebio .face,
+.profile .face {
+  background-size: 115% auto;
+  image-rendering: auto;
+}
+.preview .pvhead b {
+  white-space: nowrap;
+}
+.preview .pvhead {
+  font-size: 23rem;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:after,
+  *:before {
+    animation-duration: 0.01s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01s !important;
+  }
+}

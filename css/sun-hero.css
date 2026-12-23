@@ -1,0 +1,442 @@
+/* Kai's second portrait is optional in the profile, even when all his cards have evolved. */
+.sunRank .starline .lit,
+.starline.sunStars .lit {
+  color: #db9dff;
+  filter: drop-shadow(0 1rem 1rem #5a157c) drop-shadow(0 0 4rem #ae42ffbb);
+}
+.sunRank .sixStars {
+  filter: drop-shadow(0 0 10rem #9a53ff);
+}
+.portraitOption.sunVariant {
+  border-color: #b994e8aa;
+  background: linear-gradient(165deg, #443263, #181437);
+}
+.sunVariant .face {
+  border-color: #d6a9ff;
+}
+.sunVariant:not([aria-pressed='true']) b {
+  color: #eccfff;
+}
+.heroes .ribbon:has([data-do='htab:3']) {
+  gap: 14rem;
+}
+.heroes .bookmarks:has([data-do='htab:3']) button {
+  padding-inline: 16rem;
+  min-width: 82rem;
+}
+.heroes .bookmarks [data-do='htab:3'] {
+  color: #e1bdff;
+  gap: 5rem;
+}
+.heroes .bookmarks [data-do='htab:3'].active,
+.ghost.sunButton {
+  background: linear-gradient(180deg, #7851ac, #4a2b79);
+  border-color: #d0a2ff;
+  color: #fff1ff;
+  box-shadow:
+    inset 0 1rem 4rem #edbfff38,
+    0 2rem 0 #280e51;
+}
+.heroes .demoactions:has(.sunButton) button {
+  padding-inline: 14rem;
+  font-size: 17rem;
+  gap: 7rem;
+}
+.sunRank.detail {
+  border-color: #d5a9f6a6;
+  background: linear-gradient(140deg, #3e2d5d, #111c3b 65%, #1b1b3e);
+}
+.sunRank .profileart > div {
+  background: linear-gradient(transparent, #130c27dd 34%, #0d122bf5 92%);
+}
+.sunRank .profileart .sunExample {
+  background: #211034df;
+  border-color: #d2a5ff;
+  color: #efd6ff;
+}
+.sunRank .profileart .sunFace {
+  background-position: center 18%;
+}
+.sunRank .profileart .starline {
+  margin-bottom: 2rem;
+}
+.sunRank .attributes:has(.sunSkills) {
+  padding: 15rem 19rem;
+  gap: 7rem;
+}
+.sunSkills > div {
+  padding: 4rem 7rem;
+}
+.sunSkills > div:last-child {
+  border: 0;
+}
+.sunSkills p {
+  font-size: 15rem;
+  line-height: 1.45;
+}
+.sunSkills b {
+  font-size: 18rem;
+}
+.sunSkills .sunSpecial {
+  background: linear-gradient(100deg, #8447bd48, #3c25704f);
+  border: 1rem solid #b890fe70;
+  border-radius: 8rem;
+  padding: 6rem;
+}
+.sunSkills .sunSpecial b {
+  color: #f2d2ff;
+}
+.sunSkills .sunSpecial small {
+  background: #a65df065;
+  color: #ffe5fe;
+}
+.sunSpecial em {
+  float: right;
+  margin-top: 3rem;
+  font-size: 14rem;
+  color: #deafff;
+  font-style: normal;
+}
+.sunPane .sunGoal,
+.sunDone,
+.sunGoal button,
+.sunGoal span,
+.sunGains,
+.sunOffering,
+.sunTransform,
+.sunUnlocked {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8rem;
+}
+.sunPane .sunGoal,
+.sunPane .sunDone {
+  flex: none;
+  min-height: 49rem;
+  background: #080f27b3;
+  border: 1rem solid #e7c2ff38;
+  border-radius: 9rem;
+  color: #efd9ff;
+  font-size: 17rem;
+}
+.sunGoal button {
+  color: #ffe294;
+  font-weight: bold;
+  gap: 6rem;
+  padding: 6rem 12rem;
+}
+.sunGoal button:hover {
+  background: #32436778;
+  border-radius: 6rem;
+}
+.sunGoal span {
+  font-size: 16rem;
+  color: #c9d7ef;
+}
+.sunGoal span:before {
+  content: '';
+  height: 25rem;
+  border-left: 1rem solid #aa9dd751;
+  margin-right: 10rem;
+}
+.sunGoal b {
+  font-size: 17rem;
+  color: #f0d8ff;
+}
+.sunGoal .sunStone,
+.sunOffering .sunStone {
+  width: 33rem;
+  height: 33rem;
+  filter: drop-shadow(0 0 4rem #c688ff8a);
+}
+.sunGains {
+  font-size: 15rem;
+  color: #d5b3fc;
+  gap: 4rem;
+}
+.sunLinks {
+  display: grid;
+  grid-template-columns: 1fr 1.35fr;
+  gap: 10rem;
+  margin: 5rem 0 1rem;
+}
+.sunLinks button {
+  font-size: 17rem;
+  gap: 8rem;
+  padding-inline: 10rem;
+}
+.sunPane .sunDone {
+  font-size: 20rem;
+  color: #f1d1ff;
+  font-weight: bold;
+}
+.sunPane .sunDone .ico {
+  color: #87f7d4;
+}
+.compact .sunRank .attributes:has(.sunSkills) {
+  padding: 9rem 17rem;
+  gap: 4rem;
+}
+.compact .sunRank .sunSkills > div {
+  padding: 3rem 5rem;
+  line-height: 1.28;
+}
+.compact .sunRank .sunSkills p {
+  font-size: 14.8rem;
+  line-height: 1.35;
+}
+.compact .sunPane .sunGoal,
+.compact .sunPane .sunDone {
+  min-height: 42rem;
+}
+.compact .sunLinks button,
+.compact .attributes:has(.sunSkills) .gold {
+  min-height: 42rem;
+}
+.compact .sunLinks {
+  margin-top: 1rem;
+}
+.sunTransform {
+  gap: 22rem;
+  margin: 8rem auto 16rem;
+  color: #e2c9ff;
+}
+.sunTransform .face {
+  width: 108rem;
+  height: 108rem;
+  border-radius: 50%;
+  border: 2rem solid #ffe5a6;
+}
+.sunTransform .lunaFace,
+.sunTransform .lionFace,
+.sunTransform .floraFace,
+.sunTransform .tideFace,
+.sunTransform .sunFace {
+  border-color: #e4b9ff;
+  box-shadow: 0 0 18rem #c16fff7a;
+}
+.sunOffering {
+  color: #ead2ff;
+  font-size: 22rem;
+  font-weight: 700;
+  margin-bottom: 10rem;
+}
+/* The reveal is visual only. The stone cost was committed before this dialog opened. */
+.panel.sunReveal {
+  width: 910rem;
+  padding: 0;
+  border-color: #ffd895;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 51% 48%, #9425296b 0%, transparent 50%),
+    linear-gradient(140deg, #4e1520 0%, #1e1737 55%, #0a1530);
+}
+.sunReveal > .ornate {
+  display: none;
+}
+.sunReveal .exit {
+  z-index: 4;
+}
+.sunUnveiled {
+  display: grid;
+  grid-template-columns: 47% 53%;
+  min-height: 482rem;
+  isolation: isolate;
+}
+.sunCanvas {
+  position: relative;
+}
+.sunPortrait {
+  position: absolute;
+  inset: 0 -17% 0 0;
+  background-size: cover;
+  background-position: center top;
+  mask-image: linear-gradient(to right, black 46%, transparent 100%);
+}
+.sunCorona {
+  position: absolute;
+  left: 46%;
+  bottom: 4%;
+  width: 235rem;
+  height: 245rem;
+  background: radial-gradient(ellipse, #ffe6a16b 15%, #e7471b70 36%, transparent 68%);
+}
+.sunCorona::before {
+  content: '';
+  position: absolute;
+  inset: 75% 3% 3%;
+  border-radius: 50%;
+  border: 2rem solid #ffd477;
+  transform: rotate(-5deg);
+  box-shadow:
+    inset 0 0 16rem #fc9022,
+    0 0 12rem #f28d31,
+    0 0 0 6rem #d69a5350;
+}
+.sunModel {
+  position: absolute;
+  inset: 0;
+  background-position: center 62%;
+  filter: drop-shadow(0 0 9rem #ff8e28);
+}
+.sunFlight {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+.sunFlight i {
+  position: absolute;
+  opacity: 0;
+  width: 4rem;
+  height: 13rem;
+  border-radius: 50%;
+  background: #fff9c6;
+  box-shadow: 0 0 8rem #ff8021;
+}
+.sunInscription {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 32rem 42rem 30rem 28rem;
+  z-index: 1;
+}
+.sunUnlocked {
+  font-size: 20rem;
+  gap: 12rem;
+  letter-spacing: 1rem;
+  color: #ffe5a8;
+  font-weight: 700;
+}
+.sunInscription h2 {
+  font-size: 54rem;
+  line-height: 1.2;
+  margin-top: 12rem;
+  color: #fff6e6;
+  text-shadow: 0 0 14rem #ff805797;
+}
+.sunInscription strong {
+  font-size: 22rem;
+  color: #ffe29a;
+  margin-bottom: 10rem;
+}
+.sunVerse {
+  width: 100%;
+  border-block: 1rem solid #e0b5ff49;
+  padding: 11rem;
+  margin: 20rem 0 12rem;
+  background: linear-gradient(90deg, transparent, #8043bc45, transparent);
+}
+.sunVerse b {
+  color: #e7bfff;
+  font-size: 22rem;
+}
+.sunVerse p,
+.sunNewPortrait {
+  font-size: 16rem;
+}
+.sunInscription .row {
+  margin-top: 21rem;
+  width: 100%;
+}
+.sunInscription .row button {
+  flex: 1;
+}
+.sunInscription .gold {
+  min-width: 215rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .sunMotion .sunPortrait {
+    animation: sunDiscover 1.4s ease-out both;
+  }
+  .sunMotion .sunFlight i {
+    animation: sunSpark 0.92s ease-out calc(0.35s + var(--t)) both;
+  }
+  .sunMotion .sunCorona {
+    animation: sunUnfurl 1.05s ease-out both;
+  }
+  .sunMotion .sunInscription {
+    animation: sunDescribe 0.85s ease-out 0.18s both;
+  }
+  .sunMotion .starline .ico {
+    animation: sunEarn 0.42s ease-out both;
+    animation-delay: calc(0.55s + var(--i, 0) * 0.1s);
+  }
+  .sunMotion .starline .ico:nth-child(2) {
+    --i: 1;
+  }
+  .sunMotion .starline .ico:nth-child(3) {
+    --i: 2;
+  }
+  .sunMotion .starline .ico:nth-child(4) {
+    --i: 3;
+  }
+  .sunMotion .starline .ico:nth-child(5) {
+    --i: 4;
+  }
+  .sunMotion .starline .ico:nth-child(6) {
+    --i: 5;
+  }
+}
+@keyframes sunDiscover {
+  0% {
+    transform: scale(1.2);
+    opacity: 0;
+  }
+  35% {
+    filter: brightness(1.65);
+  }
+  100% {
+    opacity: 1;
+  }
+}
+@keyframes sunUnfurl {
+  0%,
+  20% {
+    transform: scale(0.38);
+    opacity: 0;
+  }
+  55% {
+    transform: scale(1.12);
+    filter: brightness(1.7);
+    opacity: 1;
+  }
+  100% {
+    transform: none;
+  }
+}
+@keyframes sunDescribe {
+  from {
+    transform: translateY(19rem);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes sunEarn {
+  from {
+    opacity: 0;
+    transform: scale(2.1) rotate(32deg);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+@keyframes sunSpark {
+  0% {
+    transform: rotate(var(--deg)) translateY(-27rem);
+    opacity: 0;
+  }
+  17% {
+    opacity: 1;
+  }
+  100% {
+    transform: rotate(var(--deg)) translateY(calc(-1 * var(--length)));
+    opacity: 0;
+  }
+}

@@ -1,0 +1,101 @@
+#screen.inFilm #board {
+  visibility: hidden;
+}
+#screen.inFilm .fxInBattle {
+  opacity: 0.5;
+}
+#screen .filmLayer {
+  position: absolute;
+  inset: 0;
+  isolation: isolate;
+  overflow: hidden;
+  pointer-events: none;
+}
+#screen .filmLayer canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+#screen .combatview {
+  z-index: 1;
+}
+#screen .wideview {
+  z-index: 50;
+  background: #040916;
+  pointer-events: auto;
+}
+#screen.fullFilm .fighthead {
+  pointer-events: none;
+}
+.skipFilm {
+  position: absolute;
+  right: 37rem;
+  top: 20rem;
+  border: 1rem solid #fce0a9aa;
+  color: #fff1d3;
+  padding: 9rem 21rem 9rem 24rem;
+  font-size: 20rem;
+  font-weight: 700;
+  background: #091528af;
+  border-radius: 33rem;
+  gap: 5rem;
+  box-shadow: 0 3rem 14rem #03082152;
+  backdrop-filter: blur(6rem);
+  pointer-events: auto;
+}
+.skipFilm .ico:last-child {
+  margin-left: -13rem;
+}
+.progressFilm {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 3rem;
+  transform-origin: left;
+  background: linear-gradient(90deg, #a17b40, #fff8cf);
+  box-shadow: 0 0 8rem #edd48b;
+}
+.fxmenu {
+  margin-top: 15rem;
+  min-height: 40rem;
+  font-size: 18rem;
+}
+.panel.cinemenu {
+  width: 640rem;
+  padding-block: 24rem;
+}
+.cinemenu .ornate {
+  margin-bottom: 8rem;
+}
+.cinemenu .setting {
+  padding-block: 9rem;
+}
+.filmPrefs small {
+  display: block;
+  margin-top: 1rem;
+}
+.cinemenu p {
+  font-size: 16rem;
+  color: #ffe3a9;
+  margin-top: 17rem;
+}
+.cinemenu .row.actions {
+  margin-top: 15rem;
+}
+.demoactions {
+  margin-left: auto;
+}
+.compact .panel.cinemenu .setting {
+  padding-block: 6rem;
+}
+.compact .panel:has(.fxmenu) {
+  padding-block: 20rem;
+}
+.compact .panel:has(.fxmenu) .setting {
+  padding-block: 9rem;
+}
+.compact .panel:has(.fxmenu) .actions,
+.compact .panel:has(.fxmenu) h3 {
+  margin-top: 14rem;
+}
